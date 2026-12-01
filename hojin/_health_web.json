@@ -2,16 +2,18 @@
  "ok": true,
  "available": true,
  "workflow": "hojin_web",
- "retrieved_at": "2026-11-30T13:21:45+09:00",
- "as_of_date": "2026-11-30",
- "seed": 32038,
+ "retrieved_at": "2026-12-01T20:58:20+09:00",
+ "as_of_date": "2026-12-01",
+ "seed": 32040,
  "crawled": 80,
- "records": 257,
- "skipped_robots": 39,
+ "records": 296,
+ "skipped_robots": 40,
  "skipped_http": 1,
  "by_kind": {
-  "news": 257
+  "news": 285,
+  "recruit": 4,
+  "product": 7
  },
- "gz_bytes": 15318,
+ "gz_bytes": 15007,
  "pause_sec": 1.2
 }
