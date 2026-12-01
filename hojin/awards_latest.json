@@ -1,15 +1,15 @@
 {
  "schema": "hojin_awards_latest_v1",
- "retrieved_at": "2026-11-30T12:38:11+09:00",
+ "retrieved_at": "2026-12-01T20:04:56+09:00",
  "years": [
   2026
  ],
  "by_year": {
   "2026": {
-   "records": 17038,
-   "matched": 16833,
-   "unmatched": 205,
-   "gz_bytes": 1057165
+   "records": 18543,
+   "matched": 18317,
+   "unmatched": 226,
+   "gz_bytes": 1153695
   }
  },
  "note_ja": "年度別の本体は awards/YYYY.json.gz。本ファイルは件数だけ持つ"

@@ -1,8 +1,8 @@
 {
  "schema": "edinet_codelist_v1",
- "as_of_date": "2026-11-30",
+ "as_of_date": "2026-12-01",
  "still_valid_2026": true,
- "retrieved_at": "2026-11-30T12:38:10+09:00",
+ "retrieved_at": "2026-12-01T20:04:52+09:00",
  "source_ref": {
   "publisher_ja": "金融庁 EDINET",
   "dataset_ja": "EDINETコードリスト",
@@ -14,9 +14,9 @@
   "note_ja": "提出者法人番号の列をそのまま採る。13桁でない提出者は matched:false とraw_name を残す。社名から番号を推測しない"
  },
  "counts": {
-  "filers": 11475,
-  "with_hojin_bango": 7303,
-  "listed": 3811
+  "filers": 11472,
+  "with_hojin_bango": 7306,
+  "listed": 3812
  },
  "filers": {
   "E00004": {
@@ -22459,6 +22459,14 @@
    "listed": true,
    "filer_kind_ja": "内国法人・組合"
   },
+  "E04475": {
+   "hojin_bango": "1010001132055",
+   "matched": true,
+   "raw_name": "ＪＣＯＭ株式会社",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
   "E04476": {
    "hojin_bango": "8010001077624",
    "matched": true,
@@ -38603,14 +38611,6 @@
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
-  "E23074": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "二宮　五月",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
   "E23082": {
    "hojin_bango": null,
    "matched": false,
@@ -41090,14 +41090,6 @@
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
-  },
-  "E25610": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "黒谷　純久",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
   },
   "E25611": {
    "hojin_bango": null,
@@ -45935,14 +45927,6 @@
    "hojin_bango": null,
    "matched": false,
    "raw_name": "江口　久",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
-  "E30365": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "東　行男",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
@@ -50862,7 +50846,7 @@
   "E32221": {
    "hojin_bango": "7010401108137",
    "matched": true,
-   "raw_name": "みさき投資株式会社",
+   "raw_name": "Ｄａｗｎｆｉｅｌｄ　Ｃａｐｉｔａｌ株式会社",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
@@ -52227,14 +52211,6 @@
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
   },
-  "E32716": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "大須賀　康人",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
   "E32717": {
    "hojin_bango": null,
    "matched": false,
@@ -53434,14 +53410,6 @@
    "securities_code": "65480",
    "listed": true,
    "filer_kind_ja": "内国法人・組合"
-  },
-  "E33116": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "ＫＩＮＧＤＯＭ　ＣＡＰＩＴＡＬ　ＲＥＳＯＵＲＣＥＳ　ＬＩＭＩＴＥＤ",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "外国法人・組合（有価証券報告書等の提出義務者以外）"
   },
   "E33119": {
    "hojin_bango": "4010401068862",
@@ -65979,14 +65947,6 @@
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
-  "E36820": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "アング・ワイ・フーン",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（非居住者）（組合発行者を除く）"
-  },
   "E36821": {
    "hojin_bango": null,
    "matched": false,
@@ -67643,14 +67603,6 @@
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
   },
-  "E37210": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "市瀬　一浩",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
   "E37211": {
    "hojin_bango": null,
    "matched": false,
@@ -67967,14 +67919,6 @@
    "hojin_bango": null,
    "matched": false,
    "raw_name": "春田　真",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
-  "E37301": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "立川　弘幸",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
@@ -85667,6 +85611,14 @@
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
+  "E40963": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "Ｙｏｒｋ　ＧＰ　Ｌｔｄ．",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "外国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
   "E40964": {
    "hojin_bango": "3011101023530",
    "matched": true,
@@ -91139,6 +91091,14 @@
    "listed": false,
    "filer_kind_ja": "内国法人・組合"
   },
+  "E42251": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "古川　隆太郎",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "個人（組合発行者を除く）"
+  },
   "E42252": {
    "hojin_bango": "3010001249707",
    "matched": true,
@@ -91343,8 +91303,8 @@
    "hojin_bango": "7010001214120",
    "matched": true,
    "raw_name": "ジャパンホームシールド株式会社",
-   "securities_code": null,
-   "listed": false,
+   "securities_code": "667A0",
+   "listed": true,
    "filer_kind_ja": "内国法人・組合"
   },
   "E42294": {
@@ -91787,6 +91747,14 @@
    "listed": false,
    "filer_kind_ja": "外国法人・組合（有価証券報告書等の提出義務者以外）"
   },
+  "E42425": {
+   "hojin_bango": "3010401195187",
+   "matched": true,
+   "raw_name": "株式会社ＣＲＹＬ",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
   "E42426": {
    "hojin_bango": null,
    "matched": false,
@@ -91815,6 +91783,14 @@
    "hojin_bango": "2010003053174",
    "matched": true,
    "raw_name": "合同会社Ｍ＆Ｐキャピタル",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
+  "E42484": {
+   "hojin_bango": "4010405024507",
+   "matched": true,
+   "raw_name": "一般社団法人メディカルアライアンス",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
