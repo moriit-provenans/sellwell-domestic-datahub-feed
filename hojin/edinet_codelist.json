@@ -1,8 +1,8 @@
 {
  "schema": "edinet_codelist_v1",
- "as_of_date": "2026-12-01",
+ "as_of_date": "2026-12-03",
  "still_valid_2026": true,
- "retrieved_at": "2026-12-01T20:04:52+09:00",
+ "retrieved_at": "2026-12-03T02:41:49+09:00",
  "source_ref": {
   "publisher_ja": "金融庁 EDINET",
   "dataset_ja": "EDINETコードリスト",
@@ -14,8 +14,8 @@
   "note_ja": "提出者法人番号の列をそのまま採る。13桁でない提出者は matched:false とraw_name を残す。社名から番号を推測しない"
  },
  "counts": {
-  "filers": 11472,
-  "with_hojin_bango": 7306,
+  "filers": 11475,
+  "with_hojin_bango": 7309,
   "listed": 3812
  },
  "filers": {
@@ -24606,7 +24606,7 @@
   "E04946": {
    "hojin_bango": "7010601037788",
    "matched": true,
-   "raw_name": "リコーリース株式会社",
+   "raw_name": "リトレス株式会社",
    "securities_code": "85660",
    "listed": true,
    "filer_kind_ja": "内国法人・組合"
@@ -38291,6 +38291,14 @@
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
   },
+  "E22584": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "トンファイナンス　ビーブイ",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "外国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
   "E22605": {
    "hojin_bango": null,
    "matched": false,
@@ -40498,14 +40506,6 @@
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
-  },
-  "E25063": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "城戸　恵子",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
   },
   "E25065": {
    "hojin_bango": null,
@@ -46650,14 +46650,6 @@
    "securities_code": "34750",
    "listed": true,
    "filer_kind_ja": "内国法人・組合"
-  },
-  "E30727": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "ホワイト　ナイト　インベストメント　リミテッド",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "外国法人・組合（有価証券報告書等の提出義務者以外）"
   },
   "E30728": {
    "hojin_bango": "7020001107810",
@@ -52959,14 +52951,6 @@
    "hojin_bango": null,
    "matched": false,
    "raw_name": "本田　大作",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
-  "E32976": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "澤井　光郎",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
@@ -67687,14 +67671,6 @@
    "hojin_bango": null,
    "matched": false,
    "raw_name": "日本グローバル・グロース・パートナーズ・マネジメント・インク",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "外国法人・組合（有価証券報告書等の提出義務者以外）"
-  },
-  "E37225": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "Ｒｅａｐｒａ　Ｖｅｎｔｕｒｅｓ　Ｐｔｅ．　Ｌｔｄ．",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "外国法人・組合（有価証券報告書等の提出義務者以外）"
@@ -88955,6 +88931,14 @@
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
+  "E41710": {
+   "hojin_bango": "1080003002852",
+   "matched": true,
+   "raw_name": "合同会社瀧事務所",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
   "E41714": {
    "hojin_bango": null,
    "matched": false,
@@ -89019,6 +89003,14 @@
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
+  "E41731": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "小熊　浩典",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "個人（組合発行者を除く）"
+  },
   "E41736": {
    "hojin_bango": "7010403028300",
    "matched": true,
@@ -89042,6 +89034,14 @@
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
+  },
+  "E41746": {
+   "hojin_bango": "1080001008364",
+   "matched": true,
+   "raw_name": "静岡キャピタル株式会社",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
   "E41747": {
    "hojin_bango": "3010401197943",
@@ -91786,6 +91786,30 @@
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
+  "E42481": {
+   "hojin_bango": "5040002048459",
+   "matched": true,
+   "raw_name": "有限会社プルミエ",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
+  "E42482": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "馬渕　壽道",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "個人（組合発行者を除く）"
+  },
+  "E42483": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "馬渕　誠也",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "個人（組合発行者を除く）"
   },
   "E42484": {
    "hojin_bango": "4010405024507",
