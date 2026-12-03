@@ -1,8 +1,8 @@
 {
  "schema": "edinet_codelist_v1",
- "as_of_date": "2026-12-03",
+ "as_of_date": "2026-12-04",
  "still_valid_2026": true,
- "retrieved_at": "2026-12-03T02:41:49+09:00",
+ "retrieved_at": "2026-12-04T06:41:02+09:00",
  "source_ref": {
   "publisher_ja": "金融庁 EDINET",
   "dataset_ja": "EDINETコードリスト",
@@ -16,7 +16,7 @@
  "counts": {
   "filers": 11475,
   "with_hojin_bango": 7309,
-  "listed": 3812
+  "listed": 3813
  },
  "filers": {
   "E00004": {
@@ -17478,7 +17478,7 @@
   "E03316": {
    "hojin_bango": "1011001028441",
    "matched": true,
-   "raw_name": "株式会社ユナイテッドアローズ",
+   "raw_name": "株式会社ＴＡＢＡＹＡホールディングス",
    "securities_code": "76060",
    "listed": true,
    "filer_kind_ja": "内国法人・組合"
@@ -36675,6 +36675,14 @@
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
+  "E20454": {
+   "hojin_bango": "3140001046067",
+   "matched": true,
+   "raw_name": "中野商店株式会社",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
   "E20482": {
    "hojin_bango": "6010401079602",
    "matched": true,
@@ -37486,7 +37494,7 @@
   "E21671": {
    "hojin_bango": "1010001082655",
    "matched": true,
-   "raw_name": "レオス・キャピタルワークス株式会社",
+   "raw_name": "ＳＢＩレオス・キャピタルワークス株式会社",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合"
@@ -43851,14 +43859,6 @@
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
-  "E27166": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "立川　雅尉",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
   "E27168": {
    "hojin_bango": null,
    "matched": false,
@@ -45510,7 +45510,7 @@
   "E30120": {
    "hojin_bango": "3010701013924",
    "matched": true,
-   "raw_name": "シンメンテホールディングス株式会社",
+   "raw_name": "三機シンメンテホールディングス株式会社",
    "securities_code": "60860",
    "listed": true,
    "filer_kind_ja": "内国法人・組合"
@@ -47914,14 +47914,6 @@
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
-  },
-  "E31207": {
-   "hojin_bango": "8011001073588",
-   "matched": true,
-   "raw_name": "株式会社冨田医療研究所",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
   "E31208": {
    "hojin_bango": null,
@@ -51779,6 +51771,14 @@
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
   },
+  "E32542": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "東　時生",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "個人（組合発行者を除く）"
+  },
   "E32549": {
    "hojin_bango": "7010401111553",
    "matched": true,
@@ -52727,6 +52727,14 @@
    "hojin_bango": null,
    "matched": false,
    "raw_name": "マルコム・エフ・マクリーン４世",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "個人（非居住者）（組合発行者を除く）"
+  },
+  "E32896": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "増山　太郎",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "個人（非居住者）（組合発行者を除く）"
@@ -55170,14 +55178,6 @@
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
-  },
-  "E33711": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "ＨＡＮＡＴＯＵＲ　ＳＥＲＶＩＣＥ　ＩＮＣ．",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "外国法人・組合（有価証券報告書等の提出義務者以外）"
   },
   "E33712": {
    "hojin_bango": "9470005005328",
@@ -62006,7 +62006,7 @@
   "E35766": {
    "hojin_bango": "2011001073362",
    "matched": true,
-   "raw_name": "株式会社交換できるくん",
+   "raw_name": "リフォームテクノロジー株式会社",
    "securities_code": "76950",
    "listed": true,
    "filer_kind_ja": "内国法人・組合"
@@ -66275,14 +66275,6 @@
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
   },
-  "E36921": {
-   "hojin_bango": "5011001109881",
-   "matched": true,
-   "raw_name": "株式会社バードアイ",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
-  },
   "E36922": {
    "hojin_bango": "1010401109966",
    "matched": true,
@@ -67583,14 +67575,6 @@
    "hojin_bango": null,
    "matched": false,
    "raw_name": "清川　悦男",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
-  "E37211": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "織田　一彰",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
@@ -90097,7 +90081,7 @@
    "raw_name": "古川　良太",
    "securities_code": null,
    "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
+   "filer_kind_ja": "個人（非居住者）（組合発行者を除く）"
   },
   "E42041": {
    "hojin_bango": null,
@@ -90875,6 +90859,14 @@
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
+  "E42205": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "柴田雄平",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "個人（組合発行者を除く）"
+  },
   "E42206": {
    "hojin_bango": "4040001142544",
    "matched": true,
@@ -91271,8 +91263,8 @@
    "hojin_bango": "2010001222945",
    "matched": true,
    "raw_name": "Ｍ＆Ａロイヤルアドバイザリー株式会社",
-   "securities_code": null,
-   "listed": false,
+   "securities_code": "669A0",
+   "listed": true,
    "filer_kind_ja": "内国法人・組合"
   },
   "E42287": {
@@ -91815,6 +91807,14 @@
    "hojin_bango": "4010405024507",
    "matched": true,
    "raw_name": "一般社団法人メディカルアライアンス",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
+  "E42508": {
+   "hojin_bango": "8010003053029",
+   "matched": true,
+   "raw_name": "アストリス・ファイナンシャル・アドバイザリー合同会社",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
