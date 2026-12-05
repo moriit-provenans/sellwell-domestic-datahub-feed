@@ -1,8 +1,8 @@
 {
  "ok": true,
  "workflow": "hojin_geo",
- "retrieved_at": "2026-12-04T20:11:39+09:00",
- "rows": 207049,
- "with_pref": 206817,
+ "retrieved_at": "2026-12-05T12:46:44+09:00",
+ "rows": 207047,
+ "with_pref": 206815,
  "ledger_with_pref": 5853267
 }
