@@ -1,8 +1,8 @@
 {
  "schema": "edinet_codelist_v1",
- "as_of_date": "2026-12-07",
+ "as_of_date": "2026-12-08",
  "still_valid_2026": true,
- "retrieved_at": "2026-12-07T12:42:03+09:00",
+ "retrieved_at": "2026-12-08T16:49:12+09:00",
  "source_ref": {
   "publisher_ja": "金融庁 EDINET",
   "dataset_ja": "EDINETコードリスト",
@@ -14,8 +14,8 @@
   "note_ja": "提出者法人番号の列をそのまま採る。13桁でない提出者は matched:false とraw_name を残す。社名から番号を推測しない"
  },
  "counts": {
-  "filers": 11483,
-  "with_hojin_bango": 7312,
+  "filers": 11481,
+  "with_hojin_bango": 7314,
   "listed": 3811
  },
  "filers": {
@@ -39331,6 +39331,14 @@
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
+  "E23977": {
+   "hojin_bango": "8012402017613",
+   "matched": true,
+   "raw_name": "有限会社　Ｋ．フォレスト",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
   "E23992": {
    "hojin_bango": null,
    "matched": false,
@@ -48811,6 +48819,14 @@
    "listed": true,
    "filer_kind_ja": "内国法人・組合"
   },
+  "E31561": {
+   "hojin_bango": "6140001060346",
+   "matched": true,
+   "raw_name": "株式会社中島産業",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
   "E31573": {
    "hojin_bango": "9010001103734",
    "matched": true,
@@ -56507,14 +56523,6 @@
    "listed": true,
    "filer_kind_ja": "内国法人・組合"
   },
-  "E34131": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "高橋　克実",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
   "E34134": {
    "hojin_bango": "1140001100156",
    "matched": true,
@@ -57155,14 +57163,6 @@
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
-  "E34325": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "阪上　正章",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
   "E34326": {
    "hojin_bango": "3010001193533",
    "matched": true,
@@ -57471,14 +57471,6 @@
    "hojin_bango": null,
    "matched": false,
    "raw_name": "頃安　憲司",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
-  "E34424": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "頃安　雅樹",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
@@ -67419,14 +67411,6 @@
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
   },
-  "E37190": {
-   "hojin_bango": "8011001009773",
-   "matched": true,
-   "raw_name": "株式会社ＪＲ東日本情報システム",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
-  },
   "E37192": {
    "hojin_bango": "4012401031387",
    "matched": true,
@@ -67562,14 +67546,6 @@
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
-  },
-  "E37209": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "清川　悦男",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
   },
   "E37212": {
    "hojin_bango": null,
@@ -67930,14 +67906,6 @@
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
-  },
-  "E37323": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "伊藤　智之",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
   },
   "E37324": {
    "hojin_bango": null,
@@ -86947,6 +86915,14 @@
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
+  "E41267": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "信太　万希子",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "個人（組合発行者を除く）"
+  },
   "E41271": {
    "hojin_bango": null,
    "matched": false,
@@ -91871,6 +91847,14 @@
    "hojin_bango": "4010405024507",
    "matched": true,
    "raw_name": "一般社団法人メディカルアライアンス",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
+  "E42491": {
+   "hojin_bango": "7010001015964",
+   "matched": true,
+   "raw_name": "ＫＳＧ株式会社",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
