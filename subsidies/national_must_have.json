@@ -251,7 +251,6 @@
         "jnet21-180188",
         "ministry-1914699091",
         "ministry-764844260",
-        "agency-3669330523",
         "city-27230-7177271317",
         "city-31201-8096246717",
         "city-27230-6973552160",
@@ -456,8 +455,8 @@
         "ministry-6889536517",
         "ministry-1081318621",
         "agency-3228184563",
-        "agency-7545627559",
-        "agency-4901475169"
+        "prefecture-hyogo-1014053361",
+        "prefecture-yamaguchi-3851876808"
       ],
       "eligibility_depth": "guidelines"
     },
@@ -619,10 +618,10 @@
         "ministry-4320739309",
         "ministry-492442833",
         "ministry-8363091279",
-        "ministry-9684651920",
-        "agency-3503186593",
-        "agency-1546481849",
-        "agency-2866728145"
+        "agency-4536533766",
+        "agency-7634766398",
+        "agency-2866016974",
+        "agency-8494045679"
       ],
       "eligibility_depth": "guidelines"
     },
@@ -638,12 +637,12 @@
       "acceptance_note_ja": null,
       "in_active_feed": true,
       "matched_item_ids": [
-        "a0WJ200000CDXURMA5",
         "a0WJ200000CDXUWMA5",
         "a0WJ200000CDXUVMA5",
         "a0WJ200000CDXUUMA5",
         "a0WJ200000CDXUTMA5",
         "a0WJ200000CDXUSMA5",
+        "a0WJ200000CDXURMA5",
         "a0WJ200000CDapgMAD",
         "a0WJ200000CDapmMAD",
         "a0WJ200000CDaplMAD",
@@ -811,7 +810,6 @@
       "acceptance_note_ja": null,
       "in_active_feed": true,
       "matched_item_ids": [
-        "ministry-3330858856",
         "prefecture-toyama-7757841609",
         "prefecture-nagasaki-6527989091",
         "prefecture-oita-4628963541",
@@ -830,7 +828,8 @@
         "city-14204-5577483075",
         "city-15227-8706630241",
         "city-46219-5636998541",
-        "city-46527-6045771762"
+        "city-46527-6045771762",
+        "city-06382-7441758811"
       ],
       "eligibility_depth": "page_detail"
     },
@@ -846,7 +845,6 @@
       "acceptance_note_ja": null,
       "in_active_feed": true,
       "matched_item_ids": [
-        "ministry-3330858856",
         "prefecture-toyama-7757841609",
         "prefecture-nagasaki-6527989091",
         "prefecture-oita-4628963541",
@@ -865,7 +863,8 @@
         "city-14204-5577483075",
         "city-15227-8706630241",
         "city-46219-5636998541",
-        "city-46527-6045771762"
+        "city-46527-6045771762",
+        "city-06382-7441758811"
       ],
       "eligibility_depth": "page_detail"
     },
@@ -881,7 +880,6 @@
       "acceptance_note_ja": null,
       "in_active_feed": true,
       "matched_item_ids": [
-        "ministry-3330858856",
         "prefecture-toyama-7757841609",
         "prefecture-nagasaki-6527989091",
         "prefecture-oita-4628963541",
@@ -900,7 +898,8 @@
         "city-14204-5577483075",
         "city-15227-8706630241",
         "city-46219-5636998541",
-        "city-46527-6045771762"
+        "city-46527-6045771762",
+        "city-06382-7441758811"
       ],
       "eligibility_depth": "page_detail"
     },
@@ -1085,7 +1084,6 @@
       "acceptance_note_ja": null,
       "in_active_feed": true,
       "matched_item_ids": [
-        "ministry-3330858856",
         "prefecture-toyama-7757841609",
         "prefecture-nagasaki-6527989091",
         "prefecture-oita-4628963541",
@@ -1104,7 +1102,8 @@
         "city-14204-5577483075",
         "city-15227-8706630241",
         "city-46219-5636998541",
-        "city-46527-6045771762"
+        "city-46527-6045771762",
+        "city-06382-7441758811"
       ],
       "eligibility_depth": "page_detail"
     },
