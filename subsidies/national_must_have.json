@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2026-10-30",
+  "as_of": "2026-12-09",
   "catalog_total": 40,
   "present": 40,
   "missing": 0,
@@ -55,12 +55,12 @@
         "jnet21-180204",
         "jnet21-180205",
         "jnet21-180206",
+        "jnet21-179463",
         "ministry-4553840892",
-        "ministry-7744631952",
-        "ministry-2754558839",
+        "prefecture-yamagata-9109493879",
         "prefecture-tokushima-7606775802",
         "prefecture-oita-6130031718",
-        "city-fukuoka-city-6546111542"
+        "city-fukuoka-city-6996405908"
       ],
       "eligibility_depth": "guidelines"
     },
@@ -122,25 +122,25 @@
       "in_active_feed": true,
       "matched_item_ids": [
         "a0WJ200000CDIvFMAX",
-        "a0WJ200000CDe6TMAT",
-        "jnet21-194937",
+        "a0WJ200000CDe6PMAT",
         "jnet21-191633",
-        "jnet21-188597",
         "ministry-7783705607",
         "ministry-8599430294",
+        "prefecture-ishikawa-9177978440",
+        "prefecture-ishikawa-1461871",
         "prefecture-fukui-1802748802",
         "prefecture-fukui-2740315973",
         "prefecture-fukui-7233805550",
+        "prefecture-nagano-6189115207",
         "prefecture-yamaguchi-7500736828",
         "prefecture-oita-992201438",
         "city-sendai-1363024350",
         "city-niigata-city-4391705149",
         "city-09201-5537288328",
+        "a0WJ200000CDe6TMAT",
         "prefecture-ishikawa-5675215514",
         "deep-fukui-bac89314289d",
-        "deep-fukui-97b2f82b2449",
-        "deep-mhlw-hub-2252a2aacdcd",
-        "prefecture-oita-w3-7451199211"
+        "deep-fukui-97b2f82b2449"
       ],
       "eligibility_depth": "guidelines"
     },
@@ -280,11 +280,7 @@
         "jnet21-183121",
         "jnet21-181567",
         "jnet21-181195",
-        "jnet21-180225",
-        "jnet21-180226",
-        "jnet21-180228",
-        "jnet21-180229",
-        "jnet21-180231",
+        "jnet21-178500",
         "ministry-7691619357",
         "prefecture-yamaguchi-864956097",
         "prefecture-yamaguchi-8456126342",
@@ -292,7 +288,11 @@
         "prefecture-yamaguchi-7691619357",
         "deep-mhlw-hub-858baa7cf497",
         "deep-fukuoka-n3-8b137ebce356",
-        "deep-leaf-fukuoka-e2626df04d57"
+        "deep-leaf-fukuoka-e2626df04d57",
+        "deep-mhlw-hub-337650177938",
+        "deep-mhlw-hub-b0326dbe97dd",
+        "deep-mhlw-hub-a131e2150d8a",
+        "city-28202-2652455595"
       ],
       "eligibility_depth": "guidelines"
     },
@@ -379,15 +379,15 @@
         "mirasapo-21406",
         "mirasapo-20583",
         "mirasapo-19159",
-        "mirasapo-17078",
         "agency-7267385931",
         "agency-89316208",
-        "agency-1047577427",
         "agency-4118630351",
         "agency-430075675",
         "agency-2245541157",
         "prefecture-oita-5721721587",
-        "city-sendai-2273837096"
+        "city-sendai-2273837096",
+        "city-kawasaki-4796395291",
+        "city-kumamoto-city2-5362210785"
       ],
       "eligibility_depth": "guidelines"
     },
@@ -420,9 +420,9 @@
         "a0WJ200000CDYEIMA5",
         "a0WJ200000CDeToMAL",
         "a0WJ200000CDdALMA1",
-        "a0WJ200000CDbpCMAT",
-        "mirasapo-624",
-        "mirasapo-33462"
+        "a0WfQ000003kEuHUAU",
+        "a0WfQ000003iibVUAQ",
+        "a0WJ200000CDbpCMAT"
       ],
       "eligibility_depth": "guidelines"
     },
@@ -455,7 +455,7 @@
         "ministry-9718418045",
         "ministry-6889536517",
         "ministry-1081318621",
-        "agency-3870505406",
+        "agency-3228184563",
         "agency-7545627559",
         "agency-4901475169"
       ],
@@ -484,6 +484,7 @@
         "mirasapo-28174",
         "jnet21-181526",
         "jnet21-180135",
+        "ministry-6257779470",
         "ministry-618745313",
         "ministry-753102570",
         "ministry-7421664599",
@@ -491,8 +492,7 @@
         "ministry-650326163",
         "ministry-5586155835",
         "ministry-3163576248",
-        "ministry-5119286940",
-        "ministry-1250667240"
+        "ministry-5119286940"
       ],
       "eligibility_depth": "guidelines"
     },
@@ -550,8 +550,6 @@
         "mirasapo-31373",
         "mirasapo-28132",
         "mirasapo-27828",
-        "jnet21-194291",
-        "jnet21-192352",
         "jnet21-181626",
         "jnet21-181374",
         "ministry-8151328513",
@@ -559,10 +557,12 @@
         "ministry-234812818",
         "ministry-4892038647",
         "ministry-5311170392",
-        "agency-3938048028",
         "agency-4114288129",
         "prefecture-shiga-5744429159",
-        "prefecture-shiga-3167943384"
+        "prefecture-shiga-3167943384",
+        "prefecture-yamaguchi-1286965692",
+        "city-kawasaki-5775260951",
+        "city-40203-1013375658"
       ],
       "eligibility_depth": "guidelines"
     },
@@ -609,20 +609,20 @@
         "mirasapo-32651",
         "mirasapo-32009",
         "mirasapo-31537",
-        "jnet21-192997",
-        "jnet21-192999",
-        "jnet21-193000",
-        "jnet21-193002",
-        "jnet21-192998",
+        "jnet21-195407",
         "jnet21-181240",
         "ministry-3748473312",
         "ministry-1776433262",
+        "ministry-7229698818",
+        "ministry-5846882969",
         "ministry-3235541277",
         "ministry-4320739309",
         "ministry-492442833",
         "ministry-8363091279",
         "ministry-9684651920",
-        "agency-3503186593"
+        "agency-3503186593",
+        "agency-1546481849",
+        "agency-2866728145"
       ],
       "eligibility_depth": "guidelines"
     },
@@ -638,25 +638,25 @@
       "acceptance_note_ja": null,
       "in_active_feed": true,
       "matched_item_ids": [
+        "a0WJ200000CDXURMA5",
         "a0WJ200000CDXUWMA5",
         "a0WJ200000CDXUVMA5",
         "a0WJ200000CDXUUMA5",
         "a0WJ200000CDXUTMA5",
         "a0WJ200000CDXUSMA5",
-        "a0WJ200000CDXURMA5",
-        "a0WJ200000CDaphMAD",
+        "a0WJ200000CDapgMAD",
         "a0WJ200000CDapmMAD",
         "a0WJ200000CDaplMAD",
         "a0WJ200000CDapkMAD",
         "a0WJ200000CDapjMAD",
         "a0WJ200000CDapiMAD",
-        "a0WJ200000CDapgMAD",
-        "a0WfQ000003N1RWUA0",
-        "a0WfQ000003N1RbUAK",
+        "a0WJ200000CDaphMAD",
         "a0WfQ000003N1RaUAK",
+        "a0WfQ000003N1RbUAK",
         "a0WfQ000003N1RZUA0",
         "a0WfQ000003N1RYUA0",
         "a0WfQ000003N1RXUA0",
+        "a0WfQ000003N1RWUA0",
         "a0WfQ000003N1RVUA0"
       ],
       "eligibility_depth": "guidelines"
@@ -674,13 +674,13 @@
       "in_active_feed": true,
       "matched_item_ids": [
         "a0WJ200000CDPbMMAX",
-        "a0W2x000007Cos5EAC",
         "a0WJ200000CDPyeMAH",
         "a0W5h00000UaiqSEAR",
         "a0W5h00000GMgXBEA1",
         "a0W5h00000UbU66EAF",
         "a0WJ2000000qhOQMAY",
         "a0WJ200000CDQEJMA5",
+        "a0W2x000007Cos5EAC",
         "prefecture-oita-9794225306",
         "city-sendai-781877827",
         "city-kawasaki-9730324617",
@@ -754,13 +754,13 @@
         "a0WJ200000CDYcFMAX",
         "a0WJ200000CDOVOMA5",
         "a0WJ200000CDYooMAH",
+        "a0WJ200000CDaBZMA1",
         "a0WJ200000CDZBWMA5",
         "a0WJ200000CDckfMAD",
         "a0WJ200000CDbPkMAL",
         "a0WJ200000CDe5uMAD",
         "a0WJ200000CDdrNMAT",
-        "a0WJ200000CDdrXMAT",
-        "a0WJ200000CDaPKMA1"
+        "a0WJ200000CDdrXMAT"
       ],
       "eligibility_depth": "page_detail"
     },
@@ -777,12 +777,11 @@
       "in_active_feed": true,
       "matched_item_ids": [
         "ministry-4777577871",
-        "ministry-7863340935",
+        "ministry-1829765601",
         "prefecture-niigata-5188787677",
         "prefecture-niigata-412577219",
         "prefecture-niigata-7632204276",
-        "prefecture-fukushima-2261482356",
-        "prefecture-fukushima-7859457780",
+        "prefecture-fukushima-866705784",
         "prefecture-gunma-4342159714",
         "prefecture-gunma-2682157053",
         "prefecture-gunma-9869749141",
@@ -794,6 +793,7 @@
         "city-hiroshima-city-2174596182",
         "city-hiroshima-city-4476910204",
         "city-hiroshima-city-8524482365",
+        "city-28201-7473101204",
         "city-29201-9292848362",
         "city-29201-2261918090"
       ],
@@ -811,7 +811,6 @@
       "acceptance_note_ja": null,
       "in_active_feed": true,
       "matched_item_ids": [
-        "jnet21-193656",
         "ministry-3330858856",
         "prefecture-toyama-7757841609",
         "prefecture-nagasaki-6527989091",
@@ -830,7 +829,8 @@
         "city-13209-2388796202",
         "city-14204-5577483075",
         "city-15227-8706630241",
-        "city-46219-5636998541"
+        "city-46219-5636998541",
+        "city-46527-6045771762"
       ],
       "eligibility_depth": "page_detail"
     },
@@ -956,6 +956,10 @@
         "mirasapo-624",
         "mirasapo-621",
         "mirasapo-619",
+        "mirasapo-34230",
+        "mirasapo-34135",
+        "mirasapo-34154",
+        "mirasapo-34119",
         "mirasapo-34029",
         "mirasapo-34024",
         "mirasapo-33237",
@@ -963,11 +967,7 @@
         "mirasapo-33970",
         "mirasapo-33956",
         "mirasapo-33945",
-        "mirasapo-33924",
-        "mirasapo-33912",
-        "mirasapo-33791",
-        "mirasapo-33776",
-        "mirasapo-33686"
+        "mirasapo-33924"
       ],
       "eligibility_depth": "page_detail"
     },
@@ -1152,6 +1152,7 @@
       "acceptance_note_ja": null,
       "in_active_feed": true,
       "matched_item_ids": [
+        "prefecture-ishikawa-1461871",
         "prefecture-ishikawa-1734846944",
         "prefecture-ishikawa-5675215514",
         "city-45202-1914789247",

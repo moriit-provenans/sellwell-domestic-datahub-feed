@@ -20,9 +20,9 @@
     "census_firms_by_pref_obs": 2408,
     "updated_at": "2026-07-30"
   },
-  "as_of_date": "2026-10-30",
-  "retrieved_at": "2026-10-30T10:46:22+09:00",
-  "items_total": 25379,
+  "as_of_date": "2026-12-09",
+  "retrieved_at": "2026-12-09T13:23:30+09:00",
+  "items_total": 31078,
   "judgment_ready_total": 1074,
   "has_guidelines_body_count": 8956,
   "req050": {
@@ -172,17 +172,17 @@
     "updated_at": "2026-07-31"
   },
   "workflow": "sellwell_domestic_feed_daily",
-  "note_ja": "日次補助金＋Stage4 judgment＋finder_index v2（REQ-030 F / REQ-035 / REQ-044）",
+  "note_ja": "GitHub の日次が止まっていたため、このPCで同じ手順を1回動かした（sellwell_subsidy_heal.py）",
   "finder_index_schema": "2.0.0",
-  "finder_index_count": 30169,
-  "finder_index_bytes": 16317102,
-  "finder_index_gz_bytes": 1994984,
-  "finder_index_as_of": "2026-10-30",
-  "finder_index_updated_at": "2026-10-30T10:46:12+09:00",
+  "finder_index_count": 30447,
+  "finder_index_bytes": 16466672,
+  "finder_index_gz_bytes": 2019076,
+  "finder_index_as_of": "2026-12-09",
+  "finder_index_updated_at": "2026-12-09T13:21:28+09:00",
   "finder_index_exclude": {
     "dropped_news": 631,
     "dropped_dead_or_soft_dead": 0,
-    "active_count": 30800
+    "active_count": 31078
   },
   "ok": true,
   "p0": {
@@ -195,5 +195,16 @@
     "ready": 304,
     "pct": 86.9
   },
-  "stage4_items": 13487
+  "stage4_items": 13487,
+  "healed_on_pc": true,
+  "heal_steps": {
+    "refresh": 0,
+    "stage4_prepare": 0,
+    "judgment": 0,
+    "rescore": 0,
+    "l78": 0,
+    "glance": 0,
+    "finder_v2": 0,
+    "phase3": 0
+  }
 }
