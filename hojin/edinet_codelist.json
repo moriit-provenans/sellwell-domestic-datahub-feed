@@ -1,8 +1,8 @@
 {
  "schema": "edinet_codelist_v1",
- "as_of_date": "2026-12-08",
+ "as_of_date": "2026-12-09",
  "still_valid_2026": true,
- "retrieved_at": "2026-12-08T16:49:12+09:00",
+ "retrieved_at": "2026-12-09T15:55:59+09:00",
  "source_ref": {
   "publisher_ja": "金融庁 EDINET",
   "dataset_ja": "EDINETコードリスト",
@@ -14,8 +14,8 @@
   "note_ja": "提出者法人番号の列をそのまま採る。13桁でない提出者は matched:false とraw_name を残す。社名から番号を推測しない"
  },
  "counts": {
-  "filers": 11481,
-  "with_hojin_bango": 7314,
+  "filers": 11479,
+  "with_hojin_bango": 7312,
   "listed": 3811
  },
  "filers": {
@@ -55619,14 +55619,6 @@
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
   },
-  "E33878": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "ヤマエ第一食栄会　理事長　布施　孝之",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
   "E33880": {
    "hojin_bango": "7010401081739",
    "matched": true,
@@ -58895,14 +58887,6 @@
    "hojin_bango": "3240001042196",
    "matched": true,
    "raw_name": "株式会社和幸",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
-  },
-  "E34874": {
-   "hojin_bango": "1010401090522",
-   "matched": true,
-   "raw_name": "株式会社キョウデンエリアネット",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
@@ -67947,14 +67931,6 @@
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
-  "E37331": {
-   "hojin_bango": "3010001017304",
-   "matched": true,
-   "raw_name": "株式会社サタケ",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
-  },
   "E37332": {
    "hojin_bango": null,
    "matched": false,
@@ -69550,7 +69526,7 @@
   "E37686": {
    "hojin_bango": null,
    "matched": false,
-   "raw_name": "テキーラ　リミテッド（ＴＱＵＩＬＡ　ＬＩＭＩＴＥＤ）",
+   "raw_name": "ＴＱＵＩＬＡ　ＬＩＭＩＴＥＤ",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "外国法人・組合（有価証券報告書等の提出義務者以外）"
@@ -84659,6 +84635,14 @@
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
   },
+  "E40781": {
+   "hojin_bango": "2021001031385",
+   "matched": true,
+   "raw_name": "株式会社樋口総合研究所",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
   "E40782": {
    "hojin_bango": null,
    "matched": false,
@@ -91483,14 +91467,6 @@
    "listed": false,
    "filer_kind_ja": "外国法人・組合"
   },
-  "E42346": {
-   "hojin_bango": "9011001142136",
-   "matched": true,
-   "raw_name": "株式会社Ｂｅｒｒｙ",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "内国法人・組合"
-  },
   "E42347": {
    "hojin_bango": null,
    "matched": false,
@@ -91794,6 +91770,14 @@
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
+  },
+  "E42465": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "株式会社インフィニティ・ユナイテッド",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合"
   },
   "E42470": {
    "hojin_bango": null,
