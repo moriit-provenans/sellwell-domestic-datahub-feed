@@ -1,10 +1,10 @@
 {
  "ok": true,
  "workflow": "hojin_attributes",
- "retrieved_at": "2026-12-09T15:59:20+09:00",
- "companies": 8409,
+ "retrieved_at": "2026-12-10T19:39:30+09:00",
+ "companies": 8410,
  "by_flag": {
-  "listed": 3805,
+  "listed": 3806,
   "fsa_kinshouhin": 1926,
   "electricity_retailer": 829,
   "dx_certified": 2601
