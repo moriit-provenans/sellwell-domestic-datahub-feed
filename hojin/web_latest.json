@@ -1,8 +1,8 @@
 {
  "schema": "hojin_web_latest_v1",
- "as_of_date": "2026-12-10",
+ "as_of_date": "2026-12-11",
  "still_valid_2026": true,
- "retrieved_at": "2026-12-10T20:22:48+09:00",
+ "retrieved_at": "2026-12-11T21:09:53+09:00",
  "source_ref": {
   "publisher_ja": "各社公式サイト（種: Wikidata P3225×P856）",
   "dataset_ja": "ニュース／採用／商品ページの見出し",
@@ -14,15 +14,15 @@
   "note_ja": "法人番号がある会社だけ。本文は持たない。robots が取れない／Disallow は skipped: robots。種は Wikidata。gBizINFO 全件CSVはトークン待ちで使っていない"
  },
  "counts": {
-  "seed": 32067,
+  "seed": 32068,
   "crawled": 80,
-  "records": 180,
-  "skipped_robots": 28,
-  "skipped_http": 2,
+  "records": 79,
+  "skipped_robots": 44,
+  "skipped_http": 0,
   "by_kind": {
-   "news": 169,
-   "recruit": 5,
-   "product": 6
+   "news": 73,
+   "product": 5,
+   "recruit": 1
   }
  }
 }
