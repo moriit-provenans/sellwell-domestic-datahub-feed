@@ -2,18 +2,19 @@
  "ok": true,
  "available": true,
  "workflow": "hojin_invoice",
- "retrieved_at": "2026-12-10T19:40:33+09:00",
- "as_of_date": "2026-12-09",
- "latest_published": "2026-12-09",
+ "retrieved_at": "2026-12-11T20:43:53+09:00",
+ "as_of_date": "2026-12-10",
+ "latest_published": "2026-12-10",
  "lag_days": 0,
  "days_ingested": 30,
- "records_latest": 3809,
+ "records_latest": 3012,
  "by_event_latest": {
-  "invoice_changed": 2711,
-  "invoice_expired": 578,
-  "invoice_registered": 519,
-  "invoice_deleted": 1
+  "invoice_expired": 845,
+  "invoice_changed": 1360,
+  "invoice_registered": 802,
+  "invoice_deleted": 4,
+  "invoice_cancelled": 1
  },
- "person_excluded_latest": 2166,
+ "person_excluded_latest": 3183,
  "robots_txt": "404（禁止は書いていない）"
 }
