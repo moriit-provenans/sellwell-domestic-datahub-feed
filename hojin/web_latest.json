@@ -1,8 +1,8 @@
 {
  "schema": "hojin_web_latest_v1",
- "as_of_date": "2026-12-13",
+ "as_of_date": "2026-12-14",
  "still_valid_2026": true,
- "retrieved_at": "2026-12-13T19:06:10+09:00",
+ "retrieved_at": "2026-12-14T19:53:58+09:00",
  "source_ref": {
   "publisher_ja": "各社公式サイト（種: Wikidata P3225×P856）",
   "dataset_ja": "ニュース／採用／商品ページの見出し",
@@ -16,13 +16,13 @@
  "counts": {
   "seed": 32072,
   "crawled": 80,
-  "records": 169,
+  "records": 148,
   "skipped_robots": 37,
-  "skipped_http": 0,
+  "skipped_http": 3,
   "by_kind": {
-   "news": 157,
-   "product": 7,
-   "recruit": 5
+   "news": 129,
+   "product": 13,
+   "recruit": 6
   }
  }
 }
