@@ -1,8 +1,8 @@
 {
  "schema": "edinet_codelist_v1",
- "as_of_date": "2026-12-13",
+ "as_of_date": "2026-12-14",
  "still_valid_2026": true,
- "retrieved_at": "2026-12-13T18:44:30+09:00",
+ "retrieved_at": "2026-12-14T19:06:33+09:00",
  "source_ref": {
   "publisher_ja": "金融庁 EDINET",
   "dataset_ja": "EDINETコードリスト",
@@ -14,9 +14,9 @@
   "note_ja": "提出者法人番号の列をそのまま採る。13桁でない提出者は matched:false とraw_name を残す。社名から番号を推測しない"
  },
  "counts": {
-  "filers": 11481,
-  "with_hojin_bango": 7315,
-  "listed": 3814
+  "filers": 11484,
+  "with_hojin_bango": 7316,
+  "listed": 3815
  },
  "filers": {
   "E00004": {
@@ -33539,6 +33539,14 @@
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
+  "E10589": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "石川　光久",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "個人（組合発行者を除く）"
+  },
   "E10593": {
    "hojin_bango": null,
    "matched": false,
@@ -42919,6 +42927,14 @@
    "hojin_bango": "8180001105533",
    "matched": true,
    "raw_name": "株式会社サカイ",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
+  "E26695": {
+   "hojin_bango": "8010401099474",
+   "matched": true,
+   "raw_name": "株式会社三孝社",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
@@ -75815,8 +75831,8 @@
    "hojin_bango": "3470001003159",
    "matched": true,
    "raw_name": "株式会社日本総険",
-   "securities_code": null,
-   "listed": false,
+   "securities_code": "58400",
+   "listed": true,
    "filer_kind_ja": "内国法人・組合"
   },
   "E38964": {
@@ -91866,6 +91882,14 @@
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
+  "E42554": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "インスパイア・エイパック・ホールディングス・ピー・ティー・イー・リミテッド",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "外国法人・組合（有価証券報告書等の提出義務者以外）"
   }
  }
 }

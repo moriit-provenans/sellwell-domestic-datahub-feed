@@ -1,8 +1,8 @@
 {
  "schema": "hojin_invoice_latest_v1",
- "as_of_date": "2026-12-10",
+ "as_of_date": "2026-12-11",
  "still_valid_2026": true,
- "retrieved_at": "2026-12-13T18:48:07+09:00",
+ "retrieved_at": "2026-12-14T19:10:22+09:00",
  "source_ref": {
   "publisher_ja": "国税庁",
   "dataset_ja": "適格請求書発行事業者公表サイト 差分データ（CSV）",
@@ -13,21 +13,21 @@
  "veritas": {
   "verifier": "Atlas collector",
   "note_ja": "登録番号が T＋13桁かつ人格区分=法人(2)の行だけを採る。個人は捨てる。法人番号は登録番号から機械的に取るだけで推測しない。訂正区分1は history_correction。欠測日は埋めない",
-  "skipped_person": 3183,
+  "skipped_person": 1085,
   "skipped_bad": 0,
-  "corrections": 1360
+  "corrections": 2315
  },
  "counts": {
-  "records": 3012,
+  "records": 3178,
   "by_event": {
-   "invoice_expired": 845,
-   "invoice_changed": 1360,
-   "invoice_registered": 802,
-   "invoice_deleted": 4,
-   "invoice_cancelled": 1
+   "invoice_changed": 2315,
+   "invoice_registered": 556,
+   "invoice_expired": 274,
+   "invoice_cancelled": 30,
+   "invoice_deleted": 3
   },
-  "corrections": 1360,
-  "skipped_person": 3183,
+  "corrections": 2315,
+  "skipped_person": 1085,
   "skipped_bad": 0
  }
 }
