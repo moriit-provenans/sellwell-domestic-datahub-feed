@@ -1,8 +1,8 @@
 {
  "schema": "edinet_codelist_v1",
- "as_of_date": "2026-12-14",
+ "as_of_date": "2026-12-16",
  "still_valid_2026": true,
- "retrieved_at": "2026-12-14T19:06:33+09:00",
+ "retrieved_at": "2026-12-16T01:09:09+09:00",
  "source_ref": {
   "publisher_ja": "金融庁 EDINET",
   "dataset_ja": "EDINETコードリスト",
@@ -14,9 +14,9 @@
   "note_ja": "提出者法人番号の列をそのまま採る。13桁でない提出者は matched:false とraw_name を残す。社名から番号を推測しない"
  },
  "counts": {
-  "filers": 11484,
-  "with_hojin_bango": 7316,
-  "listed": 3815
+  "filers": 11482,
+  "with_hojin_bango": 7315,
+  "listed": 3816
  },
  "filers": {
   "E00004": {
@@ -1326,7 +1326,7 @@
   "E00272": {
    "hojin_bango": "1011101036179",
    "matched": true,
-   "raw_name": "三井住建道路株式会社",
+   "raw_name": "アルソシア道路株式会社",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合"
@@ -19315,14 +19315,6 @@
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
-  "E03659": {
-   "hojin_bango": "3240001012810",
-   "matched": true,
-   "raw_name": "株式会社もみじ銀行",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
-  },
   "E03660": {
    "hojin_bango": "8250001008844",
    "matched": true,
@@ -25614,7 +25606,7 @@
   "E05179": {
    "hojin_bango": "5010001114702",
    "matched": true,
-   "raw_name": "株式会社レーサム",
+   "raw_name": "株式会社ネクスレイ",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合"
@@ -26049,14 +26041,6 @@
    "raw_name": "株式会社きょくとう",
    "securities_code": "23000",
    "listed": true,
-   "filer_kind_ja": "内国法人・組合"
-  },
-  "E05279": {
-   "hojin_bango": "1010701006244",
-   "matched": true,
-   "raw_name": "株式会社ティー・ワイ・オー",
-   "securities_code": null,
-   "listed": false,
    "filer_kind_ja": "内国法人・組合"
   },
   "E05280": {
@@ -38332,8 +38316,8 @@
    "filer_kind_ja": "外国法人・組合"
   },
   "E22636": {
-   "hojin_bango": null,
-   "matched": false,
+   "hojin_bango": "9110002010291",
+   "matched": true,
    "raw_name": "株式会社ビー・エッチ",
    "securities_code": null,
    "listed": false,
@@ -40751,8 +40735,8 @@
    "hojin_bango": "2010701007860",
    "matched": true,
    "raw_name": "日本ドライケミカル株式会社",
-   "securities_code": "19090",
-   "listed": true,
+   "securities_code": null,
+   "listed": false,
    "filer_kind_ja": "内国法人・組合"
   },
   "E25283": {
@@ -64159,7 +64143,7 @@
    "hojin_bango": "5010601039720",
    "matched": true,
    "raw_name": "株式会社Ｃｏｎｃｅｒｔｏ　Ｔｅｃｈｎｏｌｏｇｉｅｓ",
-   "securities_code": "41780",
+   "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合"
   },
@@ -90783,8 +90767,8 @@
    "hojin_bango": "4010401135084",
    "matched": true,
    "raw_name": "ＨｉＪｏＪｏ　Ｐａｒｔｎｅｒｓ株式会社",
-   "securities_code": null,
-   "listed": false,
+   "securities_code": "657A0",
+   "listed": true,
    "filer_kind_ja": "内国法人・組合"
   },
   "E42195": {
@@ -91431,8 +91415,8 @@
    "hojin_bango": "7011001090345",
    "matched": true,
    "raw_name": "スマートニュース株式会社",
-   "securities_code": null,
-   "listed": false,
+   "securities_code": "676A0",
+   "listed": true,
    "filer_kind_ja": "内国法人・組合"
   },
   "E42341": {

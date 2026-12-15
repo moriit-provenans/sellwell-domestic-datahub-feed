@@ -1,11 +1,11 @@
 {
  "ok": true,
  "workflow": "hojin_daily",
- "retrieved_at": "2026-12-14T19:06:31+09:00",
- "as_of_date": "2026-12-14",
- "latest_published": "2026-12-14",
+ "retrieved_at": "2026-12-16T01:09:07+09:00",
+ "as_of_date": "2026-12-15",
+ "latest_published": "2026-12-15",
  "lag_days": 0,
- "days_ingested": 95,
+ "days_ingested": 96,
  "missing_dates": [],
  "written_this_run": [
   "2026-12-02",
@@ -16,7 +16,8 @@
   "2026-12-09",
   "2026-12-10",
   "2026-12-11",
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "gate": {
   "ok": true,
