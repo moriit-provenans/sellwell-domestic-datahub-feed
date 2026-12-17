@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "catalog_total": 40,
   "present": 40,
   "missing": 0,
@@ -456,8 +456,8 @@
         "ministry-6889536517",
         "ministry-1081318621",
         "agency-400255711",
-        "agency-7545627559",
-        "agency-4901475169"
+        "agency-966351888",
+        "agency-7545627559"
       ],
       "eligibility_depth": "guidelines"
     },
@@ -550,6 +550,7 @@
         "mirasapo-31373",
         "mirasapo-28132",
         "mirasapo-27828",
+        "jnet21-198520",
         "jnet21-181626",
         "jnet21-181374",
         "ministry-8151328513",
@@ -561,8 +562,7 @@
         "prefecture-shiga-5744429159",
         "prefecture-shiga-3167943384",
         "prefecture-yamaguchi-1286965692",
-        "city-kawasaki-5775260951",
-        "city-40203-1013375658"
+        "city-kawasaki-5775260951"
       ],
       "eligibility_depth": "guidelines"
     },
@@ -788,14 +788,14 @@
         "prefecture-shimane-3865850257",
         "prefecture-ehime-6012566172",
         "prefecture-ehime-1312264139",
+        "prefecture-okinawa-991731473",
         "city-hiroshima-city-8941208324",
         "city-hiroshima-city-9611532290",
         "city-hiroshima-city-2174596182",
         "city-hiroshima-city-4476910204",
         "city-hiroshima-city-8524482365",
-        "city-21201-1754380843",
-        "city-29201-9292848362",
-        "city-29201-2261918090"
+        "city-07203-2477487556",
+        "city-07203-4858296074"
       ],
       "eligibility_depth": "page_detail"
     },
@@ -956,6 +956,7 @@
         "mirasapo-624",
         "mirasapo-621",
         "mirasapo-619",
+        "mirasapo-34481",
         "mirasapo-34230",
         "mirasapo-34135",
         "mirasapo-34154",
@@ -966,8 +967,7 @@
         "mirasapo-33372",
         "mirasapo-33970",
         "mirasapo-33956",
-        "mirasapo-33945",
-        "mirasapo-33924"
+        "mirasapo-33945"
       ],
       "eligibility_depth": "page_detail"
     },
