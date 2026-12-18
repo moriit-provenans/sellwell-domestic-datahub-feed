@@ -1,12 +1,12 @@
 {
  "ok": true,
  "workflow": "hojin_tenders_open",
- "retrieved_at": "2026-12-16T18:59:12+09:00",
- "as_of_date": "2026-12-16",
- "records": 7969,
- "matched": 3212,
- "with_deadline": 3807,
- "with_opening_date": 1584,
+ "retrieved_at": "2026-12-18T10:41:12+09:00",
+ "as_of_date": "2026-12-18",
+ "records": 7845,
+ "matched": 3172,
+ "with_deadline": 3724,
+ "with_opening_date": 1438,
  "detail_pages_fetched": false,
  "detail_pages_reason_ja": "ExternalDocumentURI は 774 ドメイン。p-portal 分は案件ページではなく検索トップ。kkj.go.jp の robots.txt は 404。他サイトは負荷の点で取らない"
 }

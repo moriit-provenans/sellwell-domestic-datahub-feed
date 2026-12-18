@@ -1,9 +1,7 @@
 {
  "schema": "hojin_invoice_manifest_v1",
- "retrieved_at": "2026-12-16T19:00:23+09:00",
+ "retrieved_at": "2026-12-18T10:42:12+09:00",
  "available_on_nta": [
-  "2026-10-16",
-  "2026-10-19",
   "2026-10-20",
   "2026-10-21",
   "2026-10-22",
@@ -41,11 +39,11 @@
   "2026-12-10",
   "2026-12-11",
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17"
  ],
  "ingested": [
-  "2026-10-30",
-  "2026-11-02",
   "2026-11-04",
   "2026-11-05",
   "2026-11-06",
@@ -73,34 +71,12 @@
   "2026-12-10",
   "2026-12-11",
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17"
  ],
  "missing_requested": [],
  "day_counts": {
-  "2026-10-30": {
-   "records": 564,
-   "by_event": {
-    "invoice_registered": 473,
-    "invoice_deleted": 4,
-    "invoice_expired": 82,
-    "invoice_changed": 5
-   },
-   "corrections": 5,
-   "skipped_person": 901,
-   "skipped_bad": 0
-  },
-  "2026-11-02": {
-   "records": 286,
-   "by_event": {
-    "invoice_registered": 252,
-    "invoice_changed": 13,
-    "invoice_expired": 20,
-    "invoice_deleted": 1
-   },
-   "corrections": 13,
-   "skipped_person": 416,
-   "skipped_bad": 0
-  },
   "2026-11-04": {
    "records": 288,
    "by_event": {
@@ -434,6 +410,31 @@
    },
    "corrections": 933,
    "skipped_person": 2440,
+   "skipped_bad": 0
+  },
+  "2026-12-16": {
+   "records": 3058,
+   "by_event": {
+    "invoice_changed": 1921,
+    "invoice_registered": 862,
+    "invoice_expired": 272,
+    "invoice_cancelled": 1,
+    "invoice_deleted": 2
+   },
+   "corrections": 1921,
+   "skipped_person": 822,
+   "skipped_bad": 0
+  },
+  "2026-12-17": {
+   "records": 1826,
+   "by_event": {
+    "invoice_registered": 1349,
+    "invoice_changed": 77,
+    "invoice_expired": 398,
+    "invoice_deleted": 2
+   },
+   "corrections": 77,
+   "skipped_person": 2544,
    "skipped_bad": 0
   }
  },
