@@ -1,8 +1,8 @@
 {
  "schema": "edinet_codelist_v1",
- "as_of_date": "2026-12-18",
+ "as_of_date": "2026-12-19",
  "still_valid_2026": true,
- "retrieved_at": "2026-12-18T10:38:30+09:00",
+ "retrieved_at": "2026-12-19T10:29:39+09:00",
  "source_ref": {
   "publisher_ja": "金融庁 EDINET",
   "dataset_ja": "EDINETコードリスト",
@@ -14,9 +14,9 @@
   "note_ja": "提出者法人番号の列をそのまま採る。13桁でない提出者は matched:false とraw_name を残す。社名から番号を推測しない"
  },
  "counts": {
-  "filers": 11481,
-  "with_hojin_bango": 7309,
-  "listed": 3817
+  "filers": 11488,
+  "with_hojin_bango": 7311,
+  "listed": 3816
  },
  "filers": {
   "E00004": {
@@ -5599,8 +5599,8 @@
    "hojin_bango": "8120001083009",
    "matched": true,
    "raw_name": "株式会社ソフト９９コーポレーション",
-   "securities_code": "44640",
-   "listed": true,
+   "securities_code": null,
+   "listed": false,
    "filer_kind_ja": "内国法人・組合"
   },
   "E01058": {
@@ -19262,7 +19262,7 @@
   "E03651": {
    "hojin_bango": "8180001036373",
    "matched": true,
-   "raw_name": "株式会社愛知銀行",
+   "raw_name": "株式会社あいち銀行",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合"
@@ -34687,6 +34687,14 @@
    "hojin_bango": null,
    "matched": false,
    "raw_name": "佐藤　成一",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "個人（組合発行者を除く）"
+  },
+  "E11586": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "塚本武",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
@@ -54690,6 +54698,14 @@
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
+  },
+  "E33609": {
+   "hojin_bango": "5011001068847",
+   "matched": true,
+   "raw_name": "株式会社悠晴",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
   "E33610": {
    "hojin_bango": "9030001067804",
@@ -91723,6 +91739,14 @@
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
+  "E42476": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "新海秀治",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "個人（組合発行者を除く）"
+  },
   "E42477": {
    "hojin_bango": "3130001053683",
    "matched": true,
@@ -91826,6 +91850,38 @@
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
+  "E42509": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "伊澤　智也",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "個人（組合発行者を除く）"
+  },
+  "E42510": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "田原　眞一",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "個人（組合発行者を除く）"
+  },
+  "E42512": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "小縣　信也",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "個人（組合発行者を除く）"
+  },
+  "E42514": {
+   "hojin_bango": "7011001175336",
+   "matched": true,
+   "raw_name": "ジャパンデジタルアセット株式会社",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合"
   },
   "E42515": {
    "hojin_bango": "5010402027370",
