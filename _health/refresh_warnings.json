@@ -1,0 +1,5 @@
+{
+  "stats_skipped": true,
+  "error": "ReadTimeout: HTTPSConnectionPool(host='api.e-stat.go.jp', port=443): Read timed out. (read timeout=90)",
+  "at": "2026-12-19"
+}
