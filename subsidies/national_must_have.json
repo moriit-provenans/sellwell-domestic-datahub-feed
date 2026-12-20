@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "catalog_total": 40,
   "present": 40,
   "missing": 0,
@@ -638,12 +638,12 @@
       "acceptance_note_ja": null,
       "in_active_feed": true,
       "matched_item_ids": [
+        "a0WJ200000CDXURMA5",
         "a0WJ200000CDXUWMA5",
         "a0WJ200000CDXUVMA5",
         "a0WJ200000CDXUUMA5",
         "a0WJ200000CDXUTMA5",
         "a0WJ200000CDXUSMA5",
-        "a0WJ200000CDXURMA5",
         "a0WJ200000CDaphMAD",
         "a0WJ200000CDapmMAD",
         "a0WJ200000CDaplMAD",
