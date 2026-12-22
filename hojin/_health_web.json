@@ -1,7 +1,18 @@
 {
- "ok": false,
+ "ok": true,
+ "available": true,
  "workflow": "hojin_web",
- "missing": true,
- "retrieved_at": "2026-12-21T11:24:57+09:00",
- "reason_ja": "企業サイト巡回失敗"
+ "retrieved_at": "2026-12-22T13:00:14+09:00",
+ "as_of_date": "2026-12-22",
+ "seed": 32109,
+ "crawled": 80,
+ "records": 96,
+ "skipped_robots": 45,
+ "skipped_http": 2,
+ "by_kind": {
+  "news": 94,
+  "product": 2
+ },
+ "gz_bytes": 7137,
+ "pause_sec": 1.2
 }

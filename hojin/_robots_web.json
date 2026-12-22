@@ -1,645 +1,646 @@
 {
- "retrieved_at": "2026-12-20T11:03:14+09:00",
+ "retrieved_at": "2026-12-22T13:00:14+09:00",
  "decisions": [
   {
-   "hojin_bango": "8340005007668",
-   "homepage": "http://www.houzanhall.com/zaidan/",
+   "hojin_bango": "6290001043501",
+   "homepage": "http://atelier365.net/",
+   "robots": "http_404",
+   "host": "atelier365.net",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6290001047907",
+   "homepage": "http://www.horikawabus.jp/",
    "robots": "ok",
-   "host": "www.houzanhall.com",
-   "items": 24,
+   "host": "www.horikawabus.jp",
+   "items": 0,
    "listing_n": 3
   },
   {
-   "hojin_bango": "8350001004899",
-   "homepage": "http://www.sunmarinetour.com/",
+   "hojin_bango": "6290001049168",
+   "homepage": "http://www.chikugin.co.jp/",
+   "robots": "http_404",
+   "host": "www.chikugin.co.jp",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6290001051941",
+   "homepage": "http://www.bonac.com/",
+   "robots": "ok",
+   "host": "www.bonac.com",
+   "items": 0,
+   "listing_n": 3
+  },
+  {
+   "hojin_bango": "6290001059811",
+   "homepage": "https://comiten.jp/",
+   "robots": "http_404",
+   "host": "comiten.jp",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6290001072401",
+   "homepage": "https://peaceput.com/",
+   "robots": "ok",
+   "host": "peaceput.com",
+   "items": 3,
+   "listing_n": 3
+  },
+  {
+   "hojin_bango": "6290001083241",
+   "homepage": "https://www.cyber-u.ac.jp",
+   "robots": "ok",
+   "host": "www.cyber-u.ac.jp",
+   "items": 10,
+   "listing_n": 3
+  },
+  {
+   "hojin_bango": "6290001084768",
+   "homepage": "https://www.kyuden.co.jp/td_index",
+   "robots": "http_404",
+   "host": "www.kyuden.co.jp",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6290001086260",
+   "homepage": "https://note.minna-no-ginko.com/",
+   "robots": "ok",
+   "host": "note.minna-no-ginko.com",
+   "items": 0,
+   "listing_n": 3
+  },
+  {
+   "hojin_bango": "6290001090015",
+   "homepage": "https://studio-candyfoxx.co.jp/",
    "robots": "http_-1",
-   "host": "www.sunmarinetour.com",
+   "host": "studio-candyfoxx.co.jp",
    "skipped": "robots",
    "listing_n": 0
   },
   {
-   "hojin_bango": "8350001007258",
-   "homepage": "http://www.takachihosyuzo.co.jp/",
-   "robots": "http_404",
-   "host": "www.takachihosyuzo.co.jp",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8350005000424",
-   "homepage": "https://www.nankyudai.ac.jp/gakuen/",
+   "hojin_bango": "6290002010112",
+   "homepage": "https://www.office-noir.jp/",
    "robots": "ok",
-   "host": "www.nankyudai.ac.jp",
-   "items": 0,
+   "host": "www.office-noir.jp",
+   "items": 18,
    "listing_n": 3
   },
   {
-   "hojin_bango": "8350005004111",
-   "homepage": "https://obijyo.com/",
-   "robots": "ok",
-   "host": "obijyo.com",
-   "items": 11,
-   "listing_n": 3
-  },
-  {
-   "hojin_bango": "8360001001656",
-   "homepage": "https://www.gyokusendo.co.jp/",
-   "robots": "http_404",
-   "host": "www.gyokusendo.co.jp",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8360001001929",
-   "homepage": "https://www.royal-orion.co.jp/",
+   "hojin_bango": "6290002036917",
+   "homepage": "http://www.e-fujitsubo.co.jp/",
    "robots": "http_-1",
-   "host": "www.royal-orion.co.jp",
+   "host": "www.e-fujitsubo.co.jp",
    "skipped": "robots",
    "listing_n": 0
   },
   {
-   "hojin_bango": "8360001002175",
-   "homepage": "http://ryubo.jp/",
-   "robots": "ok",
-   "host": "ryubo.jp",
-   "items": 20,
-   "listing_n": 3
-  },
-  {
-   "hojin_bango": "8360001004790",
-   "homepage": "https://www.resorts.co.jp/",
-   "robots": "ok",
-   "host": "www.resorts.co.jp",
-   "items": 0,
-   "listing_n": 1
-  },
-  {
-   "hojin_bango": "8360001006457",
-   "homepage": "http://www.p-kindai.co.jp/",
-   "robots": "http_403",
-   "host": "www.p-kindai.co.jp",
+   "hojin_bango": "6290002042808",
+   "homepage": "http://taison-inc.com/",
+   "robots": "http_-1",
+   "host": "taison-inc.com",
    "skipped": "robots",
    "listing_n": 0
   },
   {
-   "hojin_bango": "8360001006531",
-   "homepage": "http://www.ryukyugolf.com/",
+   "hojin_bango": "6290002046429",
+   "homepage": "http://www.shonaikanko.net",
+   "robots": "http_-1",
+   "host": "www.shonaikanko.net",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6290005000077",
+   "homepage": "https://www.f-hongwanji.or.jp/search/6843/",
    "robots": "ok",
-   "host": "www.ryukyugolf.com",
-   "items": 0,
+   "host": "www.f-hongwanji.or.jp",
+   "items": 9,
    "listing_n": 3
   },
   {
-   "hojin_bango": "8360001006639",
-   "homepage": "https://www.amaume.co.jp/",
-   "robots": "ok",
-   "host": "www.amaume.co.jp",
-   "items": 0,
-   "listing_n": 3
-  },
-  {
-   "hojin_bango": "8360001006713",
-   "homepage": "http://www.josef-oboe.com/",
+   "hojin_bango": "6290005000325",
+   "homepage": "http://shofukuji.or.jp/wp/",
    "robots": "http_404",
-   "host": "www.josef-oboe.com",
+   "host": "shofukuji.or.jp",
    "skipped": "robots",
    "listing_n": 0
   },
   {
-   "hojin_bango": "8360001007579",
-   "homepage": "http://www.otc-henza.co.jp/",
-   "robots": "ok",
-   "host": "www.otc-henza.co.jp",
-   "items": 0,
-   "listing_n": 3
-  },
-  {
-   "hojin_bango": "8360001007661",
-   "homepage": "http://www.taikokushuzo.com/",
-   "robots": "ok",
-   "host": "www.taikokushuzo.com",
-   "items": 0,
-   "listing_n": 1
-  },
-  {
-   "hojin_bango": "8360001008379",
-   "homepage": "http://anshin.symba.jp/",
+   "hojin_bango": "6290005000671",
+   "homepage": "http://genjuuan.com/",
    "robots": "disallow_all",
-   "host": "anshin.symba.jp",
+   "host": "genjuuan.com",
    "skipped": "robots",
    "listing_n": 0
   },
   {
-   "hojin_bango": "8360001009352",
-   "homepage": "https://www.okashigoten.com/",
+   "hojin_bango": "6290005002156",
+   "homepage": "http://www.archi-g-kai.com/",
+   "robots": "http_404",
+   "host": "www.archi-g-kai.com",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6290005006099",
+   "homepage": "http://www.umi-hachimangu.or.jp/",
    "robots": "ok",
-   "host": "www.okashigoten.com",
+   "host": "www.umi-hachimangu.or.jp",
+   "items": 0,
+   "listing_n": 2
+  },
+  {
+   "hojin_bango": "6290005006826",
+   "homepage": "https://www.kasugajinjya.jp/",
+   "robots": "ok",
+   "host": "www.kasugajinjya.jp",
+   "items": 1,
+   "listing_n": 2
+  },
+  {
+   "hojin_bango": "6290005007147",
+   "homepage": "http://www.f-vec.or.jp/",
+   "robots": "http_-1",
+   "host": "www.f-vec.or.jp",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6290005009845",
+   "homepage": "https://www.shinkin.co.jp/chikugo/",
+   "robots": "ok",
+   "host": "www.shinkin.co.jp",
    "items": 0,
    "listing_n": 3
   },
   {
-   "hojin_bango": "8360001009410",
-   "homepage": "http://kyushu-subaru.jp/okinawa/index.php",
+   "hojin_bango": "6290005010539",
+   "homepage": "http://www.kyushyu24.com/frm10.aspx",
+   "robots": "http_404",
+   "host": "www.kyushyu24.com",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6290005012007",
+   "homepage": "https://hatirakukai.wixsite.com/",
+   "robots": "ok",
+   "host": "hatirakukai.wixsite.com",
+   "skipped": "http_error",
+   "home_http": 404,
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6290801001039",
+   "homepage": "https://www.fadie.com/",
+   "robots": "http_404",
+   "host": "www.fadie.com",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6290801001559",
+   "homepage": "http://www.ktb.jrkyushu-g.co.jp/",
+   "robots": "http_-1",
+   "host": "www.ktb.jrkyushu-g.co.jp",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6290801002202",
+   "homepage": "https://www.daiichi-koutsu.co.jp/",
+   "robots": "http_-1",
+   "host": "www.daiichi-koutsu.co.jp",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6290801002615",
+   "homepage": "http://www.toho-jyutaku.co.jp",
+   "robots": "http_404",
+   "host": "www.toho-jyutaku.co.jp",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6290801004314",
+   "homepage": "http://nishitetsu-ktq.jp/",
+   "robots": "ok",
+   "host": "nishitetsu-ktq.jp",
+   "items": 0,
+   "listing_n": 3
+  },
+  {
+   "hojin_bango": "6290801005196",
+   "homepage": "http://www.kanmon-kisen.co.jp/",
+   "robots": "http_-1",
+   "host": "www.kanmon-kisen.co.jp",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6290801006558",
+   "homepage": "http://www.starflyer.jp/",
+   "robots": "http_404",
+   "host": "www.starflyer.jp",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6290801006665",
+   "homepage": "http://www.netugaku.co.jp",
+   "robots": "http_404",
+   "host": "www.netugaku.co.jp",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6290801009239",
+   "homepage": "http://www.spina.co.jp/",
+   "robots": "http_404",
+   "host": "www.spina.co.jp",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6290801010667",
+   "homepage": "http://www.mitsui-high-tec.com/",
+   "robots": "ok",
+   "host": "www.mitsui-high-tec.com",
+   "items": 5,
+   "listing_n": 3
+  },
+  {
+   "hojin_bango": "6290801011351",
+   "homepage": "http://www.okabe-mica.co.jp/",
+   "robots": "ok",
+   "host": "www.okabe-mica.co.jp",
+   "items": 0,
+   "listing_n": 3
+  },
+  {
+   "hojin_bango": "6290801012011",
+   "homepage": "https://www.wakachiku.co.jp/",
+   "robots": "http_404",
+   "host": "www.wakachiku.co.jp",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6290801015146",
+   "homepage": "https://www.nakasone.co.jp/",
+   "robots": "ok",
+   "host": "www.nakasone.co.jp",
+   "items": 2,
+   "listing_n": 2
+  },
+  {
+   "hojin_bango": "6290801015261",
+   "homepage": "http://www.taiyo-koutu.co.jp/",
+   "robots": "ok",
+   "host": "www.taiyo-koutu.co.jp",
+   "items": 9,
+   "listing_n": 3
+  },
+  {
+   "hojin_bango": "6290801015583",
+   "homepage": "http://www.lumiere-ds.com/",
+   "robots": "ok",
+   "host": "www.lumiere-ds.com",
+   "items": 0,
+   "listing_n": 3
+  },
+  {
+   "hojin_bango": "6290801015880",
+   "homepage": "http://www.nissan-shatai.co.jp/COMPANY/ADDILIATED/ADD_NSK/index.html",
+   "robots": "http_404",
+   "host": "www.nissan-shatai.co.jp",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6290801017992",
+   "homepage": "https://www.kaede-style.co.jp/",
+   "robots": "disallow_all",
+   "host": "www.kaede-style.co.jp",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6290801025401",
+   "homepage": "https://evm-j.com/",
+   "robots": "disallow_all",
+   "host": "evm-j.com",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6290805000185",
+   "homepage": "https://www.yasaka-jinja.com/",
+   "robots": "disallow_all",
+   "host": "www.yasaka-jinja.com",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6290805000391",
+   "homepage": "http://www.kenwakai.gr.jp/grp/",
+   "robots": "http_-1",
+   "host": "www.kenwakai.gr.jp",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6290805003238",
+   "homepage": "https://www.mekarijinja.com/",
+   "robots": "ok",
+   "host": "www.mekarijinja.com",
+   "items": 0,
+   "listing_n": 3
+  },
+  {
+   "hojin_bango": "6290805005044",
+   "homepage": "https://akatukinokane.com/",
+   "robots": "http_403",
+   "host": "akatukinokane.com",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6300001000509",
+   "homepage": "https://www.sagatv.co.jp/",
+   "robots": "ok",
+   "host": "www.sagatv.co.jp",
+   "items": 34,
+   "listing_n": 3
+  },
+  {
+   "hojin_bango": "6300001000970",
+   "homepage": "https://www.muraokaya.co.jp/",
+   "robots": "http_404",
+   "host": "www.muraokaya.co.jp",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6300001004245",
+   "homepage": "http://www.ds-direx.co.jp/",
+   "robots": "http_404",
+   "host": "www.ds-direx.co.jp",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6300001004996",
+   "homepage": "https://www.yutoku.jp/",
+   "robots": "ok",
+   "host": "www.yutoku.jp",
+   "items": 0,
+   "listing_n": 3
+  },
+  {
+   "hojin_bango": "6300001005730",
+   "homepage": "http://www.koransha.co.jp/",
+   "robots": "ok",
+   "host": "www.koransha.co.jp",
+   "items": 5,
+   "listing_n": 3
+  },
+  {
+   "hojin_bango": "6300001007207",
+   "homepage": "http://www.stci.co.jp/",
+   "robots": "http_-1",
+   "host": "www.stci.co.jp",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6300001008411",
+   "homepage": "https://www.ebisufm.com/",
+   "robots": "http_404",
+   "host": "www.ebisufm.com",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6300005000050",
+   "homepage": "http://www.sagajyu.com/",
+   "robots": "http_404",
+   "host": "www.sagajyu.com",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6300005002369",
+   "homepage": "https://www.hiramatsu-hp.or.jp/",
+   "robots": "ok",
+   "host": "www.hiramatsu-hp.or.jp",
+   "items": 0,
+   "listing_n": 3
+  },
+  {
+   "hojin_bango": "6300005003029",
+   "homepage": "http://jasaga.or.jp/",
+   "robots": "http_-1",
+   "host": "jasaga.or.jp",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6300005005090",
+   "homepage": "https://kagami.or.jp/",
+   "robots": "ok",
+   "host": "kagami.or.jp",
+   "items": 0,
+   "listing_n": 3
+  },
+  {
+   "hojin_bango": "6310001001299",
+   "homepage": "http://www.nagasakibank.co.jp/",
+   "robots": "http_404",
+   "host": "www.nagasakibank.co.jp",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6310001001381",
+   "homepage": "http://kyushu-subaru.jp/nishikyushu/",
    "robots": "http_404",
    "host": "kyushu-subaru.jp",
    "skipped": "robots",
    "listing_n": 0
   },
   {
-   "hojin_bango": "8360001011639",
-   "homepage": "http://www.tida-square.co.jp/",
+   "hojin_bango": "6310001003361",
+   "homepage": "http://www.nihonsiki.co.jp/",
+   "robots": "http_404",
+   "host": "www.nihonsiki.co.jp",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6310001005382",
+   "homepage": "http://tvs12.jp/",
+   "robots": "ok",
+   "host": "tvs12.jp",
+   "items": 0,
+   "listing_n": 3
+  },
+  {
+   "hojin_bango": "6310001005886",
+   "homepage": "https://english.huistenbosch.co.jp/",
+   "robots": "ok",
+   "host": "english.huistenbosch.co.jp",
+   "items": 0,
+   "listing_n": 3
+  },
+  {
+   "hojin_bango": "6310001008708",
+   "homepage": "http://www.octp-net.ne.jp/",
    "robots": "http_403",
-   "host": "www.tida-square.co.jp",
+   "host": "www.octp-net.ne.jp",
    "skipped": "robots",
    "listing_n": 0
   },
   {
-   "hojin_bango": "8360001012117",
-   "homepage": "http://www.terrace.co.jp/",
+   "hojin_bango": "6310001008798",
+   "homepage": "http://www.sadamatsu.com/",
    "robots": "ok",
-   "host": "www.terrace.co.jp",
-   "items": 6,
-   "listing_n": 3
-  },
-  {
-   "hojin_bango": "8360001013750",
-   "homepage": "http://www.kikunotsuyu.co.jp",
-   "robots": "ok",
-   "host": "www.kikunotsuyu.co.jp",
-   "items": 4,
-   "listing_n": 3
-  },
-  {
-   "hojin_bango": "8360001014591",
-   "homepage": "http://comichan.com/",
-   "robots": "http_404",
-   "host": "comichan.com",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8360001020284",
-   "homepage": "https://www.okinawasv.com/",
-   "robots": "ok",
-   "host": "www.okinawasv.com",
-   "items": 0,
-   "listing_n": 1
-  },
-  {
-   "hojin_bango": "8360002021579",
-   "homepage": "http://www.yaesen.com/",
-   "robots": "ok",
-   "host": "www.yaesen.com",
+   "host": "www.sadamatsu.com",
    "items": 0,
    "listing_n": 3
   },
   {
-   "hojin_bango": "8360005000464",
-   "homepage": "https://www.okinawa-rokin.or.jp/",
+   "hojin_bango": "6310001010283",
+   "homepage": "http://www.ikinokura.co.jp/",
    "robots": "ok",
-   "host": "www.okinawa-rokin.or.jp",
-   "items": 0,
-   "listing_n": 3
-  },
-  {
-   "hojin_bango": "8360005002428",
-   "homepage": "http://www.okisi.org/",
-   "robots": "ok",
-   "host": "www.okisi.org",
-   "items": 30,
-   "listing_n": 3
-  },
-  {
-   "hojin_bango": "8360005002469",
-   "homepage": "http://futenmagu.or.jp/",
-   "robots": "ok",
-   "host": "futenmagu.or.jp",
-   "items": 0,
-   "listing_n": 3
-  },
-  {
-   "hojin_bango": "8360005002857",
-   "homepage": "https://www.hongwanji.okinawa/",
-   "robots": "http_404",
-   "host": "www.hongwanji.okinawa",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8360005003327",
-   "homepage": "https://churashima.okinawa",
-   "robots": "http_404",
-   "host": "churashima.okinawa",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8360005004300",
-   "homepage": "http://www.okinawa.med.or.jp/",
-   "robots": "ok",
-   "host": "www.okinawa.med.or.jp",
-   "items": 0,
-   "listing_n": 3
-  },
-  {
-   "hojin_bango": "8370001001325",
-   "homepage": "http://www.ssplaza.jp/",
-   "robots": "http_-1",
-   "host": "www.ssplaza.jp",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8370001001878",
-   "homepage": "http://sennankoutsuu.web.fc2.com/",
-   "robots": "http_404",
-   "host": "sennankoutsuu.web.fc2.com",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8370001001985",
-   "homepage": "https://www.tokin.com",
-   "robots": "ok",
-   "host": "www.tokin.com",
-   "items": 0,
-   "listing_n": 3
-  },
-  {
-   "hojin_bango": "8370001006547",
-   "homepage": "https://mts-sendai.jp/",
-   "robots": "ok",
-   "host": "mts-sendai.jp",
-   "items": 0,
-   "listing_n": 1
-  },
-  {
-   "hojin_bango": "8370001006951",
-   "homepage": "http://www.ayashikanko.com/",
-   "robots": "http_404",
-   "host": "www.ayashikanko.com",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8370001007306",
-   "homepage": "http://www.datefm.co.jp",
-   "robots": "ok",
-   "host": "www.datefm.co.jp",
-   "items": 0,
-   "listing_n": 1
-  },
-  {
-   "hojin_bango": "8370001008535",
-   "homepage": "http://jhs.jp/",
-   "robots": "http_403",
-   "host": "jhs.jp",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8370001018690",
-   "homepage": "http://mitsukoshi.mistore.jp/store/sendai/",
-   "robots": "http_-1",
-   "host": "mitsukoshi.mistore.jp",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8370001020770",
-   "homepage": "http://www.knt-th.co.jp/",
-   "robots": "http_-1",
-   "host": "www.knt-th.co.jp",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8370001021505",
-   "homepage": "http://tohoku.catjd.com/",
-   "robots": "http_-1",
-   "host": "tohoku.catjd.com",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8370001042113",
-   "homepage": "https://psts.jp/",
-   "robots": "ok",
-   "host": "psts.jp",
-   "items": 0,
-   "listing_n": 3
-  },
-  {
-   "hojin_bango": "8370001046618",
-   "homepage": "https://www.iris-robotics.co.jp/",
-   "robots": "ok",
-   "host": "www.iris-robotics.co.jp",
+   "host": "www.ikinokura.co.jp",
    "items": 0,
    "listing_n": 2
   },
   {
-   "hojin_bango": "8370002002347",
-   "homepage": "https://www.ooedoonsen.jp/taoya-akiu/",
-   "robots": "ok",
-   "host": "www.ooedoonsen.jp",
-   "items": 0,
-   "listing_n": 1
-  },
-  {
-   "hojin_bango": "8370002004021",
-   "homepage": "http://www.moc-planning.com",
-   "robots": "ok",
-   "host": "www.moc-planning.com",
-   "items": 0,
-   "listing_n": 3
-  },
-  {
-   "hojin_bango": "8370002011224",
-   "homepage": "http://www.satoon.co.jp/",
-   "robots": "ok",
-   "host": "www.satoon.co.jp",
-   "items": 0,
-   "listing_n": 3
-  },
-  {
-   "hojin_bango": "8370005000629",
-   "homepage": "http://www.sendai-toshogu.or.jp/",
-   "robots": "http_-1",
-   "host": "www.sendai-toshogu.or.jp",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8370005001404",
-   "homepage": "https://www.tohtech.ac.jp/corporation/",
+   "hojin_bango": "6310001010408",
+   "homepage": "http://hirado.sakura.ne.jp/",
    "robots": "http_404",
-   "host": "www.tohtech.ac.jp",
+   "host": "hirado.sakura.ne.jp",
    "skipped": "robots",
    "listing_n": 0
   },
   {
-   "hojin_bango": "8370005001528",
-   "homepage": "http://www.morinomiyako-shinkin.co.jp",
-   "robots": "ok",
-   "host": "www.morinomiyako-shinkin.co.jp",
-   "items": 0,
-   "listing_n": 3
-  },
-  {
-   "hojin_bango": "8370005001866",
-   "homepage": "https://www.clc-japan.com/",
-   "robots": "http_404",
-   "host": "www.clc-japan.com",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8370005002385",
-   "homepage": "https://www.coconet.or.jp/",
-   "robots": "http_-1",
-   "host": "www.coconet.or.jp",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8370005002402",
-   "homepage": "https://www.miyagi-children.or.jp/",
-   "robots": "http_-1",
-   "host": "www.miyagi-children.or.jp",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8370005003152",
-   "homepage": "https://www.miyagi-pho.jp/",
-   "robots": "http_404",
-   "host": "www.miyagi-pho.jp",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8370005003367",
-   "homepage": "https://www.zuihoden.com/",
-   "robots": "http_-1",
-   "host": "www.zuihoden.com",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8370005003607",
-   "homepage": "https://objapan.org/",
-   "robots": "ok",
-   "host": "objapan.org",
-   "items": 28,
-   "listing_n": 3
-  },
-  {
-   "hojin_bango": "8370005009422",
-   "homepage": "https://ligare-sendai.com/",
-   "robots": "ok",
-   "host": "ligare-sendai.com",
-   "items": 18,
-   "listing_n": 3
-  },
-  {
-   "hojin_bango": "8370101001308",
-   "homepage": "http://www.zaoshuzo.com",
+   "hojin_bango": "6310001011018",
+   "homepage": "http://www.fctv-net.jp/",
    "robots": "disallow_all",
-   "host": "www.zaoshuzo.com",
+   "host": "www.fctv-net.jp",
    "skipped": "robots",
    "listing_n": 0
   },
   {
-   "hojin_bango": "8370105001122",
-   "homepage": "http://www.city.kakuda.miyagi.jp/syoko/page00110.shtml",
-   "robots": "http_-1",
-   "host": "www.city.kakuda.miyagi.jp",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8370105001386",
-   "homepage": "https://www.nposki.com/",
+   "hojin_bango": "6310002020447",
+   "homepage": "http://www.kiguchi-kisen.jp/",
    "robots": "http_404",
-   "host": "www.nposki.com",
+   "host": "www.kiguchi-kisen.jp",
    "skipped": "robots",
    "listing_n": 0
   },
   {
-   "hojin_bango": "8370401000050",
-   "homepage": "http://www.sk-bus.com/",
-   "robots": "http_404",
-   "host": "www.sk-bus.com",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8370501000041",
-   "homepage": "http://www.oshimakisen.com/",
-   "robots": "http_403",
-   "host": "www.oshimakisen.com",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8370501000504",
-   "homepage": "https://mitinoekiooya.jp/",
-   "robots": "http_403",
-   "host": "mitinoekiooya.jp",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8370505000483",
-   "homepage": "http://www.lsa-japan.org",
-   "robots": "http_-1",
-   "host": "www.lsa-japan.org",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8370601000346",
-   "homepage": "http://www.c-marinet.ne.jp/",
-   "robots": "http_-1",
-   "host": "www.c-marinet.ne.jp",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8370602001475",
-   "homepage": "http://www.baikado.com/index.html",
+   "hojin_bango": "6310005000330",
+   "homepage": "https://kotaiji.net/",
    "robots": "ok",
-   "host": "www.baikado.com",
+   "host": "kotaiji.net",
+   "items": 0,
+   "listing_n": 3
+  },
+  {
+   "hojin_bango": "6310005001031",
+   "homepage": "https://nagasakicci.jp/",
+   "robots": "ok",
+   "host": "nagasakicci.jp",
+   "items": 0,
+   "listing_n": 3
+  },
+  {
+   "hojin_bango": "6310005001824",
+   "homepage": "https://nagasakifm.amebaownd.com/",
+   "robots": "ok",
+   "host": "nagasakifm.amebaownd.com",
+   "items": 0,
+   "listing_n": 3
+  },
+  {
+   "hojin_bango": "6310005002450",
+   "homepage": "https://hakujyujikai.or.jp/",
+   "robots": "disallow_all",
+   "host": "hakujyujikai.or.jp",
+   "skipped": "robots",
+   "listing_n": 0
+  },
+  {
+   "hojin_bango": "6310005002772",
+   "homepage": "https://tozenji.wixsite.com/tozenji",
+   "robots": "ok",
+   "host": "tozenji.wixsite.com",
+   "items": 0,
+   "listing_n": 3
+  },
+  {
+   "hojin_bango": "6310005008035",
+   "homepage": "https://www.tm.nagasaki-u.ac.jp/society/jstm/",
+   "robots": "ok",
+   "host": "www.tm.nagasaki-u.ac.jp",
    "skipped": "http_error",
    "home_http": 404,
    "listing_n": 0
   },
   {
-   "hojin_bango": "8370801000336",
-   "homepage": "https://www.fm779.net/",
-   "robots": "ok",
-   "host": "www.fm779.net",
-   "items": 0,
-   "listing_n": 3
+   "hojin_bango": "6320001000746",
+   "homepage": "http://www.onoken.co.jp/",
+   "robots": "http_404",
+   "host": "www.onoken.co.jp",
+   "skipped": "robots",
+   "listing_n": 0
   },
   {
-   "hojin_bango": "8370805000126",
-   "homepage": "https://ekouji.net/",
+   "hojin_bango": "6320001000928",
+   "homepage": "http://www.kikuya-oita.net/",
    "robots": "ok",
-   "host": "ekouji.net",
+   "host": "www.kikuya-oita.net",
    "items": 0,
    "listing_n": 1
   },
   {
-   "hojin_bango": "8380001001035",
-   "homepage": "http://www.tohobank.co.jp/~toholease/index.html",
-   "robots": "http_404",
-   "host": "www.tohobank.co.jp",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8380001001794",
-   "homepage": "https://www.rfc.jp/",
-   "robots": "http_404",
-   "host": "www.rfc.jp",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8380001003122",
-   "homepage": "https://cocolonet.jp/",
-   "robots": "http_404",
-   "host": "cocolonet.jp",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8380001003238",
-   "homepage": "http://www.abukyu.co.jp/",
-   "robots": "disallow_all",
-   "host": "www.abukyu.co.jp",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8380001003254",
-   "homepage": "http://f-yuden.co.jp/",
-   "robots": "http_404",
-   "host": "f-yuden.co.jp",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8380001004517",
-   "homepage": "http://www.alphaclub.jp/",
-   "robots": "disallow_all",
-   "host": "www.alphaclub.jp",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8380001007899",
-   "homepage": "http://www.espoir-gr.co.jp",
-   "robots": "http_404",
-   "host": "www.espoir-gr.co.jp",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8380001009342",
-   "homepage": "http://okunomatsu.co.jp/",
+   "hojin_bango": "6320001002445",
+   "homepage": "http://oita-prime.jp/",
    "robots": "ok",
-   "host": "okunomatsu.co.jp",
+   "host": "oita-prime.jp",
    "items": 0,
    "listing_n": 3
   },
   {
-   "hojin_bango": "8380001013740",
-   "homepage": "http://www.fd-const.com/",
+   "hojin_bango": "6320001003732",
+   "homepage": "http://www.mcinc.jp/",
    "robots": "http_-1",
-   "host": "www.fd-const.com",
+   "host": "www.mcinc.jp",
    "skipped": "robots",
    "listing_n": 0
   },
   {
-   "hojin_bango": "8380001026668",
-   "homepage": "https://www.eams-robo.co.jp/",
-   "robots": "ok",
-   "host": "www.eams-robo.co.jp",
-   "items": 5,
-   "listing_n": 3
-  },
-  {
-   "hojin_bango": "8380002011280",
-   "homepage": "https://1711.jp/",
-   "robots": "http_403",
-   "host": "1711.jp",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8380005004389",
-   "homepage": "http://www.rakuou-milk.co.jp/",
+   "hojin_bango": "6320001003971",
+   "homepage": "http://www.saganoseki.jp/",
    "robots": "http_-1",
-   "host": "www.rakuou-milk.co.jp",
+   "host": "www.saganoseki.jp",
    "skipped": "robots",
    "listing_n": 0
   },
   {
-   "hojin_bango": "8380005004802",
-   "homepage": "https://onoda-shizenjuku.jp",
-   "robots": "http_404",
-   "host": "onoda-shizenjuku.jp",
-   "skipped": "robots",
-   "listing_n": 0
-  },
-  {
-   "hojin_bango": "8380005006105",
-   "homepage": "https://www.ookunisama.jp/",
+   "hojin_bango": "6320001005316",
+   "homepage": "http://www.f-hd.jp/",
    "robots": "ok",
-   "host": "www.ookunisama.jp",
-   "items": 7,
+   "host": "www.f-hd.jp",
+   "items": 0,
    "listing_n": 3
   }
  ]
