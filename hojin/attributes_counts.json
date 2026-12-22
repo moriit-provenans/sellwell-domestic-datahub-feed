@@ -1,12 +1,12 @@
 {
  "schema": "hojin_attributes_counts_v1",
- "companies": 8413,
+ "companies": 8411,
  "by_flag": {
-  "listed": 3810,
-  "fsa_kinshouhin": 1926,
+  "listed": 3813,
+  "fsa_kinshouhin": 1919,
   "electricity_retailer": 829,
   "dx_certified": 2601
  },
- "retrieved_at": "2026-12-20T10:19:47+09:00",
- "gz_bytes": 191841
+ "retrieved_at": "2026-12-22T12:29:53+09:00",
+ "gz_bytes": 191767
 }

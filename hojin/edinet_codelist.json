@@ -1,8 +1,8 @@
 {
  "schema": "edinet_codelist_v1",
- "as_of_date": "2026-12-20",
+ "as_of_date": "2026-12-22",
  "still_valid_2026": true,
- "retrieved_at": "2026-12-20T10:16:40+09:00",
+ "retrieved_at": "2026-12-22T12:26:55+09:00",
  "source_ref": {
   "publisher_ja": "金融庁 EDINET",
   "dataset_ja": "EDINETコードリスト",
@@ -15,8 +15,8 @@
  },
  "counts": {
   "filers": 11488,
-  "with_hojin_bango": 7311,
-  "listed": 3816
+  "with_hojin_bango": 7312,
+  "listed": 3819
  },
  "filers": {
   "E00004": {
@@ -29955,14 +29955,6 @@
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
-  "E06779": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "市川　周作",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
   "E06786": {
    "hojin_bango": null,
    "matched": false,
@@ -32939,14 +32931,6 @@
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
-  "E10085": {
-   "hojin_bango": "8010001011855",
-   "matched": true,
-   "raw_name": "パインブリッジ・インベストメンツ株式会社",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
-  },
   "E10089": {
    "hojin_bango": null,
    "matched": false,
@@ -33031,14 +33015,6 @@
    "hojin_bango": null,
    "matched": false,
    "raw_name": "木下　陽子",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
-  "E10177": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "和井田　俶生",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
@@ -34551,14 +34527,6 @@
    "hojin_bango": null,
    "matched": false,
    "raw_name": "折田　節子",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
-  "E11505": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "岡本和子",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
@@ -45627,14 +45595,6 @@
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
   },
-  "E30173": {
-   "hojin_bango": "7290001061394",
-   "matched": true,
-   "raw_name": "株式会社渡神",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "内国法人・組合"
-  },
   "E30179": {
    "hojin_bango": "2370302000378",
    "matched": true,
@@ -47186,14 +47146,6 @@
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
-  },
-  "E30986": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "松田　元",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（非居住者）（組合発行者を除く）"
   },
   "E30992": {
    "hojin_bango": null,
@@ -58126,7 +58078,7 @@
   "E34662": {
    "hojin_bango": "9120003013739",
    "matched": true,
-   "raw_name": "合同会社南谷ホールディングス",
+   "raw_name": "株式会社南谷ホールディングス",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
@@ -62387,14 +62339,6 @@
    "listed": false,
    "filer_kind_ja": "個人（非居住者）（組合発行者を除く）"
   },
-  "E35914": {
-   "hojin_bango": "1010401150061",
-   "matched": true,
-   "raw_name": "株式会社ＴＴＬリゾーツ",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
-  },
   "E35915": {
    "hojin_bango": null,
    "matched": false,
@@ -66191,14 +66135,6 @@
    "hojin_bango": null,
    "matched": false,
    "raw_name": "中村　篤弘",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
-  "E36934": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "竹尾　昌大",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
@@ -74094,7 +74030,7 @@
   "E38633": {
    "hojin_bango": "8130001073173",
    "matched": true,
-   "raw_name": "株式会社ＡＭＧ",
+   "raw_name": "合同会社ＡＭＧ",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
@@ -87995,6 +87931,14 @@
    "listed": false,
    "filer_kind_ja": "外国法人・組合（有価証券報告書等の提出義務者以外）"
   },
+  "E41499": {
+   "hojin_bango": "3011101076108",
+   "matched": true,
+   "raw_name": "株式会社ＵＨ６",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
   "E41504": {
    "hojin_bango": "8010001212734",
    "matched": true,
@@ -91287,8 +91231,8 @@
    "hojin_bango": "5180001021832",
    "matched": true,
    "raw_name": "株式会社コスモルート",
-   "securities_code": null,
-   "listed": false,
+   "securities_code": "687A0",
+   "listed": true,
    "filer_kind_ja": "内国法人・組合"
   },
   "E42318": {
@@ -91439,8 +91383,8 @@
    "hojin_bango": "6080401011384",
    "matched": true,
    "raw_name": "パイフォトニクス株式会社",
-   "securities_code": null,
-   "listed": false,
+   "securities_code": "680A0",
+   "listed": true,
    "filer_kind_ja": "内国法人・組合"
   },
   "E42355": {
@@ -91543,8 +91487,8 @@
    "hojin_bango": "4010001096719",
    "matched": true,
    "raw_name": "ユニテックフーズ株式会社",
-   "securities_code": null,
-   "listed": false,
+   "securities_code": "711A0",
+   "listed": true,
    "filer_kind_ja": "内国法人・組合"
   },
   "E42378": {
@@ -91682,6 +91626,14 @@
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "外国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
+  "E42418": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "袴田　勝宏",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "個人（組合発行者を除く）"
   },
   "E42425": {
    "hojin_bango": "3010401195187",
@@ -91835,6 +91787,14 @@
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
+  "E42492": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "ＧＭＯ　ＡＩコマースホールディングス株式会社",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合"
+  },
   "E42500": {
    "hojin_bango": "6010401203392",
    "matched": true,
@@ -91891,6 +91851,30 @@
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
+  "E42516": {
+   "hojin_bango": "7080401006391",
+   "matched": true,
+   "raw_name": "株式会社フォウス",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
+  "E42523": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "浜本　階生",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "個人（組合発行者を除く）"
+  },
+  "E42524": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "鈴木　健",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "個人（組合発行者を除く）"
+  },
   "E42534": {
    "hojin_bango": null,
    "matched": false,
@@ -91898,6 +91882,22 @@
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合"
+  },
+  "E42538": {
+   "hojin_bango": "6010401201768",
+   "matched": true,
+   "raw_name": "株式会社ＮＳＳＫ‐ＥＰＳＩＬＯＮ２",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
+  "E42539": {
+   "hojin_bango": "5010401201769",
+   "matched": true,
+   "raw_name": "株式会社ＮＳＳＫ‐ＥＰＳＩＬＯＮ３",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
   "E42545": {
    "hojin_bango": null,
