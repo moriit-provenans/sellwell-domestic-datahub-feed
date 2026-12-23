@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-23",
   "catalog_total": 40,
   "present": 40,
   "missing": 0,
@@ -122,7 +122,7 @@
       "in_active_feed": true,
       "matched_item_ids": [
         "a0WJ200000CDIvFMAX",
-        "a0WJ200000CDe6PMAT",
+        "a0WJ200000CDe6OMAT",
         "jnet21-191633",
         "ministry-7783705607",
         "ministry-8599430294",
@@ -447,6 +447,7 @@
         "mirasapo-29100",
         "mirasapo-29009",
         "mirasapo-27338",
+        "ministry-4341831040",
         "ministry-8635080528",
         "ministry-6102020679",
         "ministry-8919585182",
@@ -455,9 +456,8 @@
         "ministry-9718418045",
         "ministry-6889536517",
         "ministry-1081318621",
-        "agency-400255711",
-        "agency-966351888",
-        "agency-7545627559"
+        "agency-1681672760",
+        "agency-5770084800"
       ],
       "eligibility_depth": "guidelines"
     },
@@ -605,11 +605,14 @@
       "matched_item_ids": [
         "a0WfQ000004cr4DUAQ",
         "mirasapo-619",
+        "mirasapo-34502",
         "mirasapo-33237",
         "mirasapo-32666",
         "mirasapo-32651",
         "mirasapo-32009",
         "mirasapo-31537",
+        "jnet21-198793",
+        "jnet21-198794",
         "jnet21-195407",
         "jnet21-181240",
         "ministry-4033540377",
@@ -619,10 +622,7 @@
         "ministry-7229698818",
         "ministry-5846882969",
         "ministry-3235541277",
-        "ministry-4320739309",
-        "ministry-492442833",
-        "ministry-8363091279",
-        "ministry-3990860847"
+        "ministry-4320739309"
       ],
       "eligibility_depth": "guidelines"
     },
@@ -644,20 +644,20 @@
         "a0WJ200000CDXUUMA5",
         "a0WJ200000CDXUTMA5",
         "a0WJ200000CDXUSMA5",
-        "a0WJ200000CDapgMAD",
+        "a0WJ200000CDaphMAD",
         "a0WJ200000CDapmMAD",
         "a0WJ200000CDaplMAD",
         "a0WJ200000CDapkMAD",
         "a0WJ200000CDapjMAD",
         "a0WJ200000CDapiMAD",
-        "a0WJ200000CDaphMAD",
-        "a0WfQ000003N1RVUA0",
+        "a0WJ200000CDapgMAD",
+        "a0WfQ000003N1RWUA0",
         "a0WfQ000003N1RbUAK",
         "a0WfQ000003N1RaUAK",
         "a0WfQ000003N1RZUA0",
         "a0WfQ000003N1RYUA0",
         "a0WfQ000003N1RXUA0",
-        "a0WfQ000003N1RWUA0"
+        "a0WfQ000003N1RVUA0"
       ],
       "eligibility_depth": "guidelines"
     },
@@ -781,21 +781,21 @@
         "prefecture-niigata-5188787677",
         "prefecture-niigata-412577219",
         "prefecture-niigata-7632204276",
-        "prefecture-fukushima-866705784",
         "prefecture-gunma-4342159714",
         "prefecture-gunma-2682157053",
         "prefecture-gunma-9869749141",
         "prefecture-shimane-3865850257",
         "prefecture-ehime-6012566172",
         "prefecture-ehime-1312264139",
+        "city-chiba-city-1974029936",
+        "city-chiba-city-4967378730",
         "city-hiroshima-city-8941208324",
         "city-hiroshima-city-9611532290",
         "city-hiroshima-city-2174596182",
         "city-hiroshima-city-4476910204",
         "city-hiroshima-city-8524482365",
-        "city-07203-2477487556",
-        "city-07203-4858296074",
-        "city-07203-4517562266"
+        "city-45201-870285621",
+        "prefecture-fukushima-866705784"
       ],
       "eligibility_depth": "page_detail"
     },
@@ -956,6 +956,7 @@
         "mirasapo-624",
         "mirasapo-621",
         "mirasapo-619",
+        "mirasapo-34502",
         "mirasapo-34481",
         "mirasapo-34230",
         "mirasapo-34135",
@@ -966,8 +967,7 @@
         "mirasapo-33237",
         "mirasapo-33372",
         "mirasapo-33970",
-        "mirasapo-33956",
-        "mirasapo-33945"
+        "mirasapo-33956"
       ],
       "eligibility_depth": "page_detail"
     },
