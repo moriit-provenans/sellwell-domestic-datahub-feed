@@ -1,8 +1,8 @@
 {
  "schema": "edinet_codelist_v1",
- "as_of_date": "2026-12-22",
+ "as_of_date": "2026-12-23",
  "still_valid_2026": true,
- "retrieved_at": "2026-12-22T12:26:55+09:00",
+ "retrieved_at": "2026-12-23T11:42:25+09:00",
  "source_ref": {
   "publisher_ja": "金融庁 EDINET",
   "dataset_ja": "EDINETコードリスト",
@@ -14,9 +14,9 @@
   "note_ja": "提出者法人番号の列をそのまま採る。13桁でない提出者は matched:false とraw_name を残す。社名から番号を推測しない"
  },
  "counts": {
-  "filers": 11488,
-  "with_hojin_bango": 7312,
-  "listed": 3819
+  "filers": 11494,
+  "with_hojin_bango": 7315,
+  "listed": 3818
  },
  "filers": {
   "E00004": {
@@ -31595,14 +31595,6 @@
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
   },
-  "E08576": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "河野　義勝",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
   "E08587": {
    "hojin_bango": "7011001068366",
    "matched": true,
@@ -44639,8 +44631,8 @@
    "hojin_bango": "1010401108134",
    "matched": true,
    "raw_name": "株式会社デジタルハーツホールディングス",
-   "securities_code": "36760",
-   "listed": true,
+   "securities_code": null,
+   "listed": false,
    "filer_kind_ja": "内国法人・組合"
   },
   "E27659": {
@@ -49515,6 +49507,14 @@
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
   },
+  "E31839": {
+   "hojin_bango": "1010901026166",
+   "matched": true,
+   "raw_name": "株式会社日本テクノロジーベンチャーパートナーズ",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
   "E31840": {
    "hojin_bango": null,
    "matched": false,
@@ -52642,6 +52642,14 @@
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "個人（非居住者）（組合発行者を除く）"
+  },
+  "E32898": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "鈴木　達夫",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "個人（組合発行者を除く）"
   },
   "E32899": {
    "hojin_bango": null,
@@ -67203,14 +67211,6 @@
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
   },
-  "E37180": {
-   "hojin_bango": "3010401162732",
-   "matched": true,
-   "raw_name": "株式会社おがの",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
-  },
   "E37183": {
    "hojin_bango": "1010001221460",
    "matched": true,
@@ -67659,14 +67659,6 @@
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
   },
-  "E37296": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "岡田　吉高",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
   "E37298": {
    "hojin_bango": null,
    "matched": false,
@@ -67895,14 +67887,6 @@
    "hojin_bango": null,
    "matched": false,
    "raw_name": "福原　正大",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
-  "E37371": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "岡田　令奈",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
@@ -91347,6 +91331,14 @@
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
   },
+  "E42348": {
+   "hojin_bango": "2010401110618",
+   "matched": true,
+   "raw_name": "株式会社ｉｎｖｅｓｔｏｒｓ　ｃａｐｉｔａｌ　ｐａｒｔｎｅｒｓ",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
   "E42349": {
    "hojin_bango": null,
    "matched": false,
@@ -91415,6 +91407,14 @@
    "hojin_bango": "8010001269956",
    "matched": true,
    "raw_name": "株式会社ＢＣＪ－１１６",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
+  "E42362": {
+   "hojin_bango": "5011101014503",
+   "matched": true,
+   "raw_name": "ＮＤＩソリューションズ株式会社",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
@@ -91611,6 +91611,14 @@
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
   },
+  "E42404": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "服部　恭之",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "個人（組合発行者を除く）"
+  },
   "E42413": {
    "hojin_bango": null,
    "matched": false,
@@ -91690,6 +91698,14 @@
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
+  "E42475": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "島本　鉄弥",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "個人（組合発行者を除く）"
   },
   "E42476": {
    "hojin_bango": null,
@@ -91795,6 +91811,14 @@
    "listed": false,
    "filer_kind_ja": "内国法人・組合"
   },
+  "E42495": {
+   "hojin_bango": "1080405003226",
+   "matched": true,
+   "raw_name": "学校法人光産業創成大学院大学",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
   "E42500": {
    "hojin_bango": "6010401203392",
    "matched": true,
@@ -91874,6 +91898,30 @@
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
+  },
+  "E42527": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "Ｏａｓｉｓ　Ａｃｔｉｖｅ　Ｖａｌｕｅ　Ｔｗｏ　（Ｈｏｎｇ　Ｋｏｎｇ）Ｌｉｍｉｔｅｄ",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "外国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
+  "E42528": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "Ｏａｓｉｓ　Ａｃｔｉｖｅ　Ｖａｌｕｅ　Ｏｎｅ　（Ｈｏｎｇ　Ｋｏｎｇ）Ｌｉｍｉｔｅｄ",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "外国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
+  "E42529": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "Ｊａｐａｎ　Ｏｐｐｏｒｔｕｎｉｔｉｅｓ　ＩＩ　（Ｈｏｎｇ　Ｋｏｎｇ）　Ｌｉｍｉｔｅｄ",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "外国法人・組合（有価証券報告書等の提出義務者以外）"
   },
   "E42534": {
    "hojin_bango": null,

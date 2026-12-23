@@ -2,19 +2,18 @@
  "ok": true,
  "available": true,
  "workflow": "hojin_large_retail",
- "retrieved_at": "2026-12-22T12:30:28+09:00",
- "records": 239,
+ "retrieved_at": "2026-12-23T11:45:49+09:00",
+ "records": 238,
  "matched": 27,
- "unmatched": 212,
+ "unmatched": 211,
  "with_open_on": 127,
  "unmatched_by_reason": {
-  "store_name_only": 158,
+  "store_name_only": 157,
   "no_trade_name": 20,
   "no_hit": 14,
   "ambiguous": 20
  },
  "by_prefecture": {
-  "京都府": 1,
   "兵庫県": 7,
   "千葉県": 46,
   "埼玉県": 12,
@@ -24,7 +23,6 @@
   "神戸市": 70
  },
  "prefectures": [
-  "京都府",
   "兵庫県",
   "千葉県",
   "埼玉県",
@@ -34,5 +32,5 @@
   "神戸市"
  ],
  "not_collected_ja": "愛知県の旧トップURLは無限リダイレクトのため使わない（年次の法第5条は収録）。神奈川県域の県ページは四半期PDFのみ。横浜市HTMLは収録。政令市のうち川崎・相模原・名古屋・さいたま・千葉市は未収録。経産省全国一括は令和5年度末で終了。47は取らない",
- "gz_bytes": 12542
+ "gz_bytes": 12520
 }
