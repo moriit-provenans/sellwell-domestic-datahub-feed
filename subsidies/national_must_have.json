@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "catalog_total": 40,
   "present": 40,
   "missing": 0,
@@ -611,8 +611,10 @@
         "mirasapo-32651",
         "mirasapo-32009",
         "mirasapo-31537",
-        "jnet21-198793",
         "jnet21-198794",
+        "jnet21-198793",
+        "jnet21-198791",
+        "jnet21-198792",
         "jnet21-195407",
         "jnet21-181240",
         "ministry-4033540377",
@@ -620,9 +622,7 @@
         "ministry-1776433262",
         "ministry-7081853501",
         "ministry-7229698818",
-        "ministry-5846882969",
-        "ministry-3235541277",
-        "ministry-4320739309"
+        "ministry-5846882969"
       ],
       "eligibility_depth": "guidelines"
     },
@@ -644,19 +644,19 @@
         "a0WJ200000CDXUUMA5",
         "a0WJ200000CDXUTMA5",
         "a0WJ200000CDXUSMA5",
-        "a0WJ200000CDaphMAD",
+        "a0WJ200000CDapkMAD",
         "a0WJ200000CDapmMAD",
         "a0WJ200000CDaplMAD",
-        "a0WJ200000CDapkMAD",
         "a0WJ200000CDapjMAD",
         "a0WJ200000CDapiMAD",
+        "a0WJ200000CDaphMAD",
         "a0WJ200000CDapgMAD",
-        "a0WfQ000003N1RWUA0",
+        "a0WfQ000003N1RYUA0",
         "a0WfQ000003N1RbUAK",
         "a0WfQ000003N1RaUAK",
         "a0WfQ000003N1RZUA0",
-        "a0WfQ000003N1RYUA0",
         "a0WfQ000003N1RXUA0",
+        "a0WfQ000003N1RWUA0",
         "a0WfQ000003N1RVUA0"
       ],
       "eligibility_depth": "guidelines"
@@ -794,8 +794,8 @@
         "city-hiroshima-city-2174596182",
         "city-hiroshima-city-4476910204",
         "city-hiroshima-city-8524482365",
-        "city-45201-870285621",
-        "prefecture-fukushima-866705784"
+        "city-21201-1754380843",
+        "city-45201-870285621"
       ],
       "eligibility_depth": "page_detail"
     },
