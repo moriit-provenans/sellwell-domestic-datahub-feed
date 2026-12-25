@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "catalog_total": 40,
   "present": 40,
   "missing": 0,
@@ -56,10 +56,10 @@
         "jnet21-180205",
         "jnet21-180206",
         "ministry-4553840892",
-        "prefecture-yamagata-9109493879",
         "prefecture-tokushima-7606775802",
         "prefecture-oita-6130031718",
         "city-fukuoka-city-6996405908",
+        "prefecture-yamagata-9109493879",
         "city-fukuoka-city-6546111542"
       ],
       "eligibility_depth": "guidelines"
@@ -245,6 +245,7 @@
       "acceptance_note_ja": null,
       "in_active_feed": true,
       "matched_item_ids": [
+        "jnet21-199034",
         "jnet21-183112",
         "jnet21-180484",
         "jnet21-180186",
@@ -456,8 +457,8 @@
         "ministry-9718418045",
         "ministry-6889536517",
         "ministry-1081318621",
-        "agency-1681672760",
-        "agency-5770084800"
+        "agency-5770084800",
+        "agency-400255711"
       ],
       "eligibility_depth": "guidelines"
     },
@@ -482,7 +483,6 @@
         "mirasapo-27807",
         "mirasapo-24088",
         "mirasapo-28174",
-        "jnet21-195409",
         "jnet21-181526",
         "jnet21-180135",
         "ministry-6257779470",
@@ -492,7 +492,8 @@
         "ministry-831414393",
         "ministry-650326163",
         "ministry-5586155835",
-        "ministry-3163576248"
+        "ministry-3163576248",
+        "ministry-5119286940"
       ],
       "eligibility_depth": "guidelines"
     },
@@ -611,18 +612,18 @@
         "mirasapo-32651",
         "mirasapo-32009",
         "mirasapo-31537",
-        "jnet21-198794",
-        "jnet21-198793",
+        "jnet21-199101",
         "jnet21-198791",
         "jnet21-198792",
+        "jnet21-198793",
+        "jnet21-198794",
         "jnet21-195407",
         "jnet21-181240",
         "ministry-4033540377",
         "ministry-3748473312",
         "ministry-1776433262",
         "ministry-7081853501",
-        "ministry-7229698818",
-        "ministry-5846882969"
+        "ministry-7229698818"
       ],
       "eligibility_depth": "guidelines"
     },
@@ -638,12 +639,12 @@
       "acceptance_note_ja": null,
       "in_active_feed": true,
       "matched_item_ids": [
-        "a0WJ200000CDXURMA5",
         "a0WJ200000CDXUWMA5",
         "a0WJ200000CDXUVMA5",
         "a0WJ200000CDXUUMA5",
         "a0WJ200000CDXUTMA5",
         "a0WJ200000CDXUSMA5",
+        "a0WJ200000CDXURMA5",
         "a0WJ200000CDapkMAD",
         "a0WJ200000CDapmMAD",
         "a0WJ200000CDaplMAD",
@@ -651,10 +652,10 @@
         "a0WJ200000CDapiMAD",
         "a0WJ200000CDaphMAD",
         "a0WJ200000CDapgMAD",
-        "a0WfQ000003N1RYUA0",
-        "a0WfQ000003N1RbUAK",
         "a0WfQ000003N1RaUAK",
+        "a0WfQ000003N1RbUAK",
         "a0WfQ000003N1RZUA0",
+        "a0WfQ000003N1RYUA0",
         "a0WfQ000003N1RXUA0",
         "a0WfQ000003N1RWUA0",
         "a0WfQ000003N1RVUA0"
@@ -759,8 +760,8 @@
         "a0WJ200000CDckfMAD",
         "a0WJ200000CDe5uMAD",
         "a0WJ200000CDdrNMAT",
-        "a0WJ200000CDdrXMAT",
-        "a0WJ200000CDaPKMA1"
+        "a0WJ200000CDaPKMA1",
+        "a0WJ200000CDdrXMAT"
       ],
       "eligibility_depth": "page_detail"
     },
@@ -777,7 +778,6 @@
       "in_active_feed": true,
       "matched_item_ids": [
         "ministry-4777577871",
-        "ministry-1829765601",
         "prefecture-niigata-5188787677",
         "prefecture-niigata-412577219",
         "prefecture-niigata-7632204276",
@@ -794,8 +794,9 @@
         "city-hiroshima-city-2174596182",
         "city-hiroshima-city-4476910204",
         "city-hiroshima-city-8524482365",
+        "city-45201-870285621",
         "city-21201-1754380843",
-        "city-45201-870285621"
+        "prefecture-fukushima-866705784"
       ],
       "eligibility_depth": "page_detail"
     },
@@ -948,9 +949,9 @@
       "acceptance_note_ja": null,
       "in_active_feed": true,
       "matched_item_ids": [
+        "mirasapo-29680",
         "mirasapo-33520",
         "mirasapo-29772",
-        "mirasapo-29680",
         "mirasapo-29674",
         "mirasapo-29668",
         "mirasapo-624",
@@ -1152,6 +1153,7 @@
       "acceptance_note_ja": null,
       "in_active_feed": true,
       "matched_item_ids": [
+        "prefecture-ishikawa-673523547",
         "prefecture-ishikawa-1461871",
         "prefecture-ishikawa-1734846944",
         "prefecture-ishikawa-5675215514",
