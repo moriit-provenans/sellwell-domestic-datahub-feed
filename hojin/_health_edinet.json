@@ -1,10 +1,10 @@
 {
  "ok": true,
  "workflow": "hojin_edinet",
- "retrieved_at": "2026-12-25T11:42:44+09:00",
+ "retrieved_at": "2026-12-26T11:30:42+09:00",
  "codelist": {
-  "filers": 11507,
-  "with_hojin_bango": 7319
+  "filers": 11513,
+  "with_hojin_bango": 7323
  },
  "documents_api": {
   "available": false,

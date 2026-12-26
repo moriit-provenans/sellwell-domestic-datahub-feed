@@ -1,8 +1,8 @@
 {
  "schema": "edinet_codelist_v1",
- "as_of_date": "2026-12-25",
+ "as_of_date": "2026-12-26",
  "still_valid_2026": true,
- "retrieved_at": "2026-12-25T11:42:44+09:00",
+ "retrieved_at": "2026-12-26T11:30:41+09:00",
  "source_ref": {
   "publisher_ja": "金融庁 EDINET",
   "dataset_ja": "EDINETコードリスト",
@@ -14,8 +14,8 @@
   "note_ja": "提出者法人番号の列をそのまま採る。13桁でない提出者は matched:false とraw_name を残す。社名から番号を推測しない"
  },
  "counts": {
-  "filers": 11507,
-  "with_hojin_bango": 7319,
+  "filers": 11513,
+  "with_hojin_bango": 7323,
   "listed": 3818
  },
  "filers": {
@@ -45642,6 +45642,14 @@
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "個人（非居住者）（組合発行者を除く）"
+  },
+  "E30203": {
+   "hojin_bango": "7011201011588",
+   "matched": true,
+   "raw_name": "株式会社ネクストフィールド",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
   "E30217": {
    "hojin_bango": "6010001156594",
@@ -91947,6 +91955,14 @@
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
   },
+  "E42525": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "米山　実香",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "個人（組合発行者を除く）"
+  },
   "E42527": {
    "hojin_bango": null,
    "matched": false,
@@ -92011,6 +92027,30 @@
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
   },
+  "E42550": {
+   "hojin_bango": "5250001005927",
+   "matched": true,
+   "raw_name": "長府物産株式会社",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
+  "E42551": {
+   "hojin_bango": "9250001005923",
+   "matched": true,
+   "raw_name": "株式会社長府精機",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
+  "E42552": {
+   "hojin_bango": "1250001005922",
+   "matched": true,
+   "raw_name": "株式会社長府共済会",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
   "E42554": {
    "hojin_bango": null,
    "matched": false,
@@ -92074,6 +92114,14 @@
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
+  "E42613": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "高橋洋一",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "個人（組合発行者を除く）"
   }
  }
 }
