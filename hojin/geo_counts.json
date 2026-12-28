@@ -1,10 +1,10 @@
 {
  "schema": "hojin_geo_counts_v1",
- "looked_up": 234760,
- "rows": 234755,
- "with_pref": 234400,
+ "looked_up": 234759,
+ "rows": 234754,
+ "with_pref": 234399,
  "ledger_companies": 5870692,
  "ledger_with_pref": 5860788,
- "retrieved_at": "2026-12-27T10:49:28+09:00",
- "gz_bytes": 6321924
+ "retrieved_at": "2026-12-28T11:20:12+09:00",
+ "gz_bytes": 6321909
 }

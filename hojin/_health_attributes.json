@@ -1,12 +1,7 @@
 {
- "ok": true,
+ "ok": false,
  "workflow": "hojin_attributes",
- "retrieved_at": "2026-12-27T10:49:20+09:00",
- "companies": 8410,
- "by_flag": {
-  "listed": 3812,
-  "fsa_kinshouhin": 1919,
-  "electricity_retailer": 829,
-  "dx_certified": 2601
- }
+ "missing": true,
+ "retrieved_at": "2026-12-28T11:20:04+09:00",
+ "reason_ja": "属性コレクタ失敗"
 }
