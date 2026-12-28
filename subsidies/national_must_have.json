@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "catalog_total": 40,
   "present": 40,
   "missing": 0,
@@ -639,18 +639,18 @@
       "acceptance_note_ja": null,
       "in_active_feed": true,
       "matched_item_ids": [
-        "a0WJ200000CDXURMA5",
-        "a0WJ200000CDXUWMA5",
         "a0WJ200000CDXUVMA5",
         "a0WJ200000CDXUUMA5",
         "a0WJ200000CDXUTMA5",
         "a0WJ200000CDXUSMA5",
-        "a0WJ200000CDapiMAD",
+        "a0WJ200000CDXURMA5",
+        "a0WJ200000CDXUWMA5",
+        "a0WJ200000CDaphMAD",
         "a0WJ200000CDapmMAD",
         "a0WJ200000CDaplMAD",
         "a0WJ200000CDapkMAD",
         "a0WJ200000CDapjMAD",
-        "a0WJ200000CDaphMAD",
+        "a0WJ200000CDapiMAD",
         "a0WJ200000CDapgMAD",
         "a0WfQ000003N1RZUA0",
         "a0WfQ000003N1RbUAK",
@@ -795,8 +795,8 @@
         "city-hiroshima-city-4476910204",
         "city-hiroshima-city-8524482365",
         "city-21201-1539541622",
-        "city-42201-4471920080",
-        "city-42201-8327026634"
+        "city-45201-870285621",
+        "city-42201-4471920080"
       ],
       "eligibility_depth": "page_detail"
     },
