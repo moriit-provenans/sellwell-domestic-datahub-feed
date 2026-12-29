@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "metric_id": "jp.subsidy.adoption_stats",
   "title_ja": "補助金採択率・公募回統計（全国系主要制度）",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "source": "各執行団体の採択結果公表ページ",
   "note_ja": "REQ-045 P1（wave2）。jGrants APIに採択履歴はないため、公式公表HTML/プレスを収集。ものづくり全公募回＋持続化直近2回＋IT導入2025第8次＋デジタル化・AI2026第1次＋事業再構築第13回＋大規模成長投資（省力化）第3〜5次を収録。大規模成長投資は公式ポータル一時取得不能のため veritas=△（二次出典一致値）。",
   "coverage": {
@@ -17,51 +17,6 @@
           "https://portal.monodukuri-hojo.jp/saitaku.html"
         ],
         "linked_active_sample": [
-          {
-            "id": "a0WJ200000CDTzMMAX",
-            "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（19次締切）",
-            "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDTzMMAX",
-            "industry_slugs": [
-              "manufacturing-total"
-            ],
-            "judgment_ready": false
-          },
-          {
-            "id": "a0WJ200000CDVkeMAH",
-            "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）",
-            "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH",
-            "industry_slugs": [
-              "manufacturing-total"
-            ],
-            "judgment_ready": false
-          },
-          {
-            "id": "a0WJ200000CDX4vMAH",
-            "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（21次締切）",
-            "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX4vMAH",
-            "industry_slugs": [
-              "manufacturing-total"
-            ],
-            "judgment_ready": false
-          },
-          {
-            "id": "a0WJ200000CDYimMAH",
-            "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（22次締切）",
-            "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH",
-            "industry_slugs": [
-              "manufacturing-total"
-            ],
-            "judgment_ready": false
-          },
-          {
-            "id": "a0WJ200000CDdtMMAT",
-            "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（23次締切）",
-            "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT",
-            "industry_slugs": [
-              "manufacturing-total"
-            ],
-            "judgment_ready": false
-          },
           {
             "id": "deep-c3be8b97fb6c",
             "title": "【経済産業省】中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金（3次公募）の公募 - 相模原市ものづくり企業支援サイト",
@@ -86,6 +41,47 @@
               "manufacturing-total"
             ],
             "judgment_ready": false
+          },
+          {
+            "id": "mirasapo-29369",
+            "title": "中小企業庁担当者に聞く「ものづくり補助金（令和6年度補正）」",
+            "detail_url": "https://mirasapo-plus.go.jp/infomation/29369/",
+            "industry_slugs": [
+              "manufacturing-total"
+            ],
+            "judgment_ready": false
+          },
+          {
+            "id": "city-kawasaki-4796395291",
+            "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+            "detail_url": "http://portal.monodukuri-hojo.jp/",
+            "industry_slugs": [
+              "manufacturing-total"
+            ],
+            "judgment_ready": false
+          },
+          {
+            "id": "city-kawasaki-fix-1170732803",
+            "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+            "detail_url": "http://portal.monodukuri-hojo.jp/",
+            "industry_slugs": [
+              "manufacturing-total"
+            ],
+            "judgment_ready": false
+          },
+          {
+            "id": "deep-44ed55005509",
+            "title": "【経済産業省】「IT導入補助金2024」の概要公表について - 相模原市ものづくり企業支援サイト",
+            "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-144-2/",
+            "industry_slugs": [],
+            "judgment_ready": false
+          },
+          {
+            "id": "deep-6131b09530c9",
+            "title": "【経済産業省】コンテンツ海外展開促進・基盤強化事業費補助金の募集について（～11/10） - 相模原市ものづくり企業支援サイト",
+            "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-142/",
+            "industry_slugs": [],
+            "judgment_ready": false
           }
         ]
       },
@@ -100,6 +96,51 @@
           "https://www.chusho.meti.go.jp/koukai/hojyokin/saitaku/2025/250926001.html"
         ],
         "linked_active_sample": [
+          {
+            "id": "mirasapo-33469",
+            "title": "中小企業庁担当者に聞く「持続化補助金」",
+            "detail_url": "https://mirasapo-plus.go.jp/infomation/33469/",
+            "industry_slugs": [
+              "untagged"
+            ],
+            "judgment_ready": false
+          },
+          {
+            "id": "mirasapo-33462",
+            "title": "中小企業庁担当者に聞く | 令和8年度 小規模事業者持続化補助金のポイント",
+            "detail_url": "https://mirasapo-plus.go.jp/hint/33462/",
+            "industry_slugs": [
+              "untagged"
+            ],
+            "judgment_ready": false
+          },
+          {
+            "id": "mirasapo-28899",
+            "title": "中小企業庁担当者に聞く「令和7年度　小規模事業者持続化補助金（一般型（通常枠）・創業型）のポイント」",
+            "detail_url": "https://mirasapo-plus.go.jp/infomation/28899/",
+            "industry_slugs": [
+              "untagged"
+            ],
+            "judgment_ready": false
+          },
+          {
+            "id": "prefecture-tokushima-4173195217",
+            "title": "【徳島県】【経済産業省】「小規模事業者持続化補助金<創業型>（第3回）」公募要領の公開について",
+            "detail_url": "https://www.pref.tokushima.lg.jp/entrepreneur/7310232/",
+            "industry_slugs": [
+              "untagged"
+            ],
+            "judgment_ready": false
+          },
+          {
+            "id": "city-kawasaki-7355749009",
+            "title": "【川崎市】小規模事業者持続化補助金（経済産業省） 外部リンク",
+            "detail_url": "https://www.chusho.meti.go.jp/keiei/shokibo/jizoku/",
+            "industry_slugs": [
+              "untagged"
+            ],
+            "judgment_ready": false
+          },
           {
             "id": "a0WJ200000CDKbTMAX",
             "title": "⼩規模事業者持続化補助⾦＜⼀般型 災害⽀援枠（令和６年能登半島地震等）＞６次公募【商⼯会地区】",
@@ -122,51 +163,6 @@
             "id": "a0WJ200000CDOcTMAX",
             "title": "小規模事業者持続化補助金＜一般型 災害支援枠（令和６年能登半島地震等）＞７次公募【商工会議所地区】",
             "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDOcTMAX",
-            "industry_slugs": [
-              "untagged"
-            ],
-            "judgment_ready": true
-          },
-          {
-            "id": "a0WJ200000CDOLIMA5",
-            "title": "⼩規模事業者持続化補助⾦＜⼀般型 災害⽀援枠（令和６年能登半島地震等）＞７次公募【商⼯会地区】",
-            "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDOLIMA5",
-            "industry_slugs": [
-              "untagged"
-            ],
-            "judgment_ready": true
-          },
-          {
-            "id": "a0WJ200000CDUg2MAH",
-            "title": "小規模事業者持続化補助金＜一般型 災害支援枠（令和６年能登半島地震等）＞８次公募【商工会議所地区】",
-            "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDUg2MAH",
-            "industry_slugs": [
-              "untagged"
-            ],
-            "judgment_ready": true
-          },
-          {
-            "id": "a0WJ200000CDUGBMA5",
-            "title": "⼩規模事業者持続化補助⾦＜⼀般型 災害⽀援枠（令和６年能登半島地震等）＞８次公募【商⼯会地区】",
-            "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDUGBMA5",
-            "industry_slugs": [
-              "untagged"
-            ],
-            "judgment_ready": true
-          },
-          {
-            "id": "a0WJ200000CDW4SMAX",
-            "title": "小規模事業者持続化補助金＜一般型 災害支援枠（令和６年能登半島地震等）＞９次公募【商工会議所地区】",
-            "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDW4SMAX",
-            "industry_slugs": [
-              "untagged"
-            ],
-            "judgment_ready": true
-          },
-          {
-            "id": "a0WJ200000CDeToMAL",
-            "title": "小規模事業者持続化補助金＜一般型 災害支援枠（令和８年熊本地震）＞１次公募【商工会議所地区】",
-            "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDeToMAL",
             "industry_slugs": [
               "untagged"
             ],
@@ -458,24 +454,6 @@
             "judgment_ready": false
           },
           {
-            "id": "a0WJ200000CDSBJMA5",
-            "title": "【４次公募】令和6年度補正予算 中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金",
-            "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDSBJMA5",
-            "industry_slugs": [
-              "untagged"
-            ],
-            "judgment_ready": true
-          },
-          {
-            "id": "a0WJ200000CDXgBMAX",
-            "title": "【５次公募】令和7年度補正予算 中堅・中小・スタートアップの賃上げに向けた省力化等の大規模成長投資補助金",
-            "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXgBMAX",
-            "industry_slugs": [
-              "untagged"
-            ],
-            "judgment_ready": true
-          },
-          {
             "id": "mirasapo-33924",
             "title": "中小企業庁担当者に聞く「中小企業省力化投資補助金」",
             "detail_url": "https://mirasapo-plus.go.jp/infomation/33924/",
@@ -510,6 +488,24 @@
               "untagged"
             ],
             "judgment_ready": false
+          },
+          {
+            "id": "mirasapo-27809",
+            "title": "中小企業庁担当者に聞く「より活用しやすく!　令和7年中小企業省力化投資補助金のポイント」",
+            "detail_url": "https://mirasapo-plus.go.jp/infomation/27809/",
+            "industry_slugs": [
+              "untagged"
+            ],
+            "judgment_ready": false
+          },
+          {
+            "id": "mirasapo-27807",
+            "title": "中小企業庁担当者に聞く 「より活用しやすく!　中小企業省力化投資補助金のポイント」",
+            "detail_url": "https://mirasapo-plus.go.jp/hint/27807/",
+            "industry_slugs": [
+              "untagged"
+            ],
+            "judgment_ready": false
           }
         ]
       }
@@ -522,7 +518,7 @@
     {
       "as_of_date": "2026-08-07",
       "still_valid_2026": true,
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "monodukuri",
@@ -542,51 +538,6 @@
         "food-beverage"
       ],
       "linked_active_sample": [
-        {
-          "id": "a0WJ200000CDTzMMAX",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（19次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDTzMMAX",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDVkeMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDX4vMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（21次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX4vMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDYimMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（22次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDdtMMAT",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（23次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
         {
           "id": "deep-c3be8b97fb6c",
           "title": "【経済産業省】中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金（3次公募）の公募 - 相模原市ものづくり企業支援サイト",
@@ -611,6 +562,47 @@
             "manufacturing-total"
           ],
           "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-29369",
+          "title": "中小企業庁担当者に聞く「ものづくり補助金（令和6年度補正）」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/29369/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-4796395291",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-fix-1170732803",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-44ed55005509",
+          "title": "【経済産業省】「IT導入補助金2024」の概要公表について - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-144-2/",
+          "industry_slugs": [],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-6131b09530c9",
+          "title": "【経済産業省】コンテンツ海外展開促進・基盤強化事業費補助金の募集について（～11/10） - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-142/",
+          "industry_slugs": [],
+          "judgment_ready": false
         }
       ],
       "source": "ものづくり・商業・サービス生産性向上促進補助金",
@@ -620,7 +612,7 @@
     {
       "as_of_date": "2026-05-12",
       "still_valid_2026": true,
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "digital-ai-2026",
@@ -720,7 +712,7 @@
     {
       "as_of_date": "2026-04-30",
       "still_valid_2026": true,
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "monodukuri",
@@ -740,51 +732,6 @@
         "food-beverage"
       ],
       "linked_active_sample": [
-        {
-          "id": "a0WJ200000CDTzMMAX",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（19次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDTzMMAX",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDVkeMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDX4vMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（21次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX4vMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDYimMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（22次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDdtMMAT",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（23次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
         {
           "id": "deep-c3be8b97fb6c",
           "title": "【経済産業省】中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金（3次公募）の公募 - 相模原市ものづくり企業支援サイト",
@@ -809,6 +756,47 @@
             "manufacturing-total"
           ],
           "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-29369",
+          "title": "中小企業庁担当者に聞く「ものづくり補助金（令和6年度補正）」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/29369/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-4796395291",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-fix-1170732803",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-44ed55005509",
+          "title": "【経済産業省】「IT導入補助金2024」の概要公表について - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-144-2/",
+          "industry_slugs": [],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-6131b09530c9",
+          "title": "【経済産業省】コンテンツ海外展開促進・基盤強化事業費補助金の募集について（～11/10） - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-142/",
+          "industry_slugs": [],
+          "judgment_ready": false
         }
       ],
       "source": "ものづくり・商業・サービス生産性向上促進補助金",
@@ -818,7 +806,7 @@
     {
       "as_of_date": "2026-03-17",
       "still_valid_2026": true,
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "jizokuka-ippan-tsujo",
@@ -836,6 +824,51 @@
         "manufacturing-total"
       ],
       "linked_active_sample": [
+        {
+          "id": "mirasapo-33469",
+          "title": "中小企業庁担当者に聞く「持続化補助金」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/33469/",
+          "industry_slugs": [
+            "untagged"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-33462",
+          "title": "中小企業庁担当者に聞く | 令和8年度 小規模事業者持続化補助金のポイント",
+          "detail_url": "https://mirasapo-plus.go.jp/hint/33462/",
+          "industry_slugs": [
+            "untagged"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-28899",
+          "title": "中小企業庁担当者に聞く「令和7年度　小規模事業者持続化補助金（一般型（通常枠）・創業型）のポイント」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/28899/",
+          "industry_slugs": [
+            "untagged"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "prefecture-tokushima-4173195217",
+          "title": "【徳島県】【経済産業省】「小規模事業者持続化補助金<創業型>（第3回）」公募要領の公開について",
+          "detail_url": "https://www.pref.tokushima.lg.jp/entrepreneur/7310232/",
+          "industry_slugs": [
+            "untagged"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-7355749009",
+          "title": "【川崎市】小規模事業者持続化補助金（経済産業省） 外部リンク",
+          "detail_url": "https://www.chusho.meti.go.jp/keiei/shokibo/jizoku/",
+          "industry_slugs": [
+            "untagged"
+          ],
+          "judgment_ready": false
+        },
         {
           "id": "a0WJ200000CDKbTMAX",
           "title": "⼩規模事業者持続化補助⾦＜⼀般型 災害⽀援枠（令和６年能登半島地震等）＞６次公募【商⼯会地区】",
@@ -862,51 +895,6 @@
             "untagged"
           ],
           "judgment_ready": true
-        },
-        {
-          "id": "a0WJ200000CDOLIMA5",
-          "title": "⼩規模事業者持続化補助⾦＜⼀般型 災害⽀援枠（令和６年能登半島地震等）＞７次公募【商⼯会地区】",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDOLIMA5",
-          "industry_slugs": [
-            "untagged"
-          ],
-          "judgment_ready": true
-        },
-        {
-          "id": "a0WJ200000CDUg2MAH",
-          "title": "小規模事業者持続化補助金＜一般型 災害支援枠（令和６年能登半島地震等）＞８次公募【商工会議所地区】",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDUg2MAH",
-          "industry_slugs": [
-            "untagged"
-          ],
-          "judgment_ready": true
-        },
-        {
-          "id": "a0WJ200000CDUGBMA5",
-          "title": "⼩規模事業者持続化補助⾦＜⼀般型 災害⽀援枠（令和６年能登半島地震等）＞８次公募【商⼯会地区】",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDUGBMA5",
-          "industry_slugs": [
-            "untagged"
-          ],
-          "judgment_ready": true
-        },
-        {
-          "id": "a0WJ200000CDW4SMAX",
-          "title": "小規模事業者持続化補助金＜一般型 災害支援枠（令和６年能登半島地震等）＞９次公募【商工会議所地区】",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDW4SMAX",
-          "industry_slugs": [
-            "untagged"
-          ],
-          "judgment_ready": true
-        },
-        {
-          "id": "a0WJ200000CDeToMAL",
-          "title": "小規模事業者持続化補助金＜一般型 災害支援枠（令和８年熊本地震）＞１次公募【商工会議所地区】",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDeToMAL",
-          "industry_slugs": [
-            "untagged"
-          ],
-          "judgment_ready": true
         }
       ],
       "source": "小規模事業者持続化補助金＜一般型・通常枠＞",
@@ -916,7 +904,7 @@
     {
       "as_of_date": "2026-02-17",
       "still_valid_2026": true,
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "it-donyu-2025",
@@ -1016,7 +1004,7 @@
     {
       "as_of_date": "2026-01-23",
       "still_valid_2026": true,
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "monodukuri",
@@ -1036,51 +1024,6 @@
         "food-beverage"
       ],
       "linked_active_sample": [
-        {
-          "id": "a0WJ200000CDTzMMAX",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（19次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDTzMMAX",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDVkeMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDX4vMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（21次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX4vMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDYimMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（22次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDdtMMAT",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（23次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
         {
           "id": "deep-c3be8b97fb6c",
           "title": "【経済産業省】中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金（3次公募）の公募 - 相模原市ものづくり企業支援サイト",
@@ -1105,6 +1048,47 @@
             "manufacturing-total"
           ],
           "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-29369",
+          "title": "中小企業庁担当者に聞く「ものづくり補助金（令和6年度補正）」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/29369/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-4796395291",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-fix-1170732803",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-44ed55005509",
+          "title": "【経済産業省】「IT導入補助金2024」の概要公表について - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-144-2/",
+          "industry_slugs": [],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-6131b09530c9",
+          "title": "【経済産業省】コンテンツ海外展開促進・基盤強化事業費補助金の募集について（～11/10） - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-142/",
+          "industry_slugs": [],
+          "judgment_ready": false
         }
       ],
       "source": "ものづくり・商業・サービス生産性向上促進補助金",
@@ -1114,7 +1098,7 @@
     {
       "as_of_date": "2026-01-01",
       "still_valid_2026": true,
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "△",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "daikibo-seicho-shoryoku",
@@ -1149,24 +1133,6 @@
           "judgment_ready": false
         },
         {
-          "id": "a0WJ200000CDSBJMA5",
-          "title": "【４次公募】令和6年度補正予算 中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDSBJMA5",
-          "industry_slugs": [
-            "untagged"
-          ],
-          "judgment_ready": true
-        },
-        {
-          "id": "a0WJ200000CDXgBMAX",
-          "title": "【５次公募】令和7年度補正予算 中堅・中小・スタートアップの賃上げに向けた省力化等の大規模成長投資補助金",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXgBMAX",
-          "industry_slugs": [
-            "untagged"
-          ],
-          "judgment_ready": true
-        },
-        {
           "id": "mirasapo-33924",
           "title": "中小企業庁担当者に聞く「中小企業省力化投資補助金」",
           "detail_url": "https://mirasapo-plus.go.jp/infomation/33924/",
@@ -1201,6 +1167,24 @@
             "untagged"
           ],
           "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-27809",
+          "title": "中小企業庁担当者に聞く「より活用しやすく!　令和7年中小企業省力化投資補助金のポイント」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/27809/",
+          "industry_slugs": [
+            "untagged"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-27807",
+          "title": "中小企業庁担当者に聞く 「より活用しやすく!　中小企業省力化投資補助金のポイント」",
+          "detail_url": "https://mirasapo-plus.go.jp/hint/27807/",
+          "industry_slugs": [
+            "untagged"
+          ],
+          "judgment_ready": false
         }
       ],
       "source": "中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金",
@@ -1210,7 +1194,7 @@
     {
       "as_of_date": "2025-10-27",
       "still_valid_2026": true,
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "monodukuri",
@@ -1230,51 +1214,6 @@
         "food-beverage"
       ],
       "linked_active_sample": [
-        {
-          "id": "a0WJ200000CDTzMMAX",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（19次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDTzMMAX",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDVkeMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDX4vMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（21次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX4vMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDYimMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（22次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDdtMMAT",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（23次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
         {
           "id": "deep-c3be8b97fb6c",
           "title": "【経済産業省】中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金（3次公募）の公募 - 相模原市ものづくり企業支援サイト",
@@ -1299,6 +1238,47 @@
             "manufacturing-total"
           ],
           "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-29369",
+          "title": "中小企業庁担当者に聞く「ものづくり補助金（令和6年度補正）」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/29369/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-4796395291",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-fix-1170732803",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-44ed55005509",
+          "title": "【経済産業省】「IT導入補助金2024」の概要公表について - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-144-2/",
+          "industry_slugs": [],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-6131b09530c9",
+          "title": "【経済産業省】コンテンツ海外展開促進・基盤強化事業費補助金の募集について（～11/10） - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-142/",
+          "industry_slugs": [],
+          "judgment_ready": false
         }
       ],
       "source": "ものづくり・商業・サービス生産性向上促進補助金",
@@ -1308,7 +1288,7 @@
     {
       "as_of_date": "2025-10-15",
       "still_valid_2026": true,
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "△",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "daikibo-seicho-shoryoku",
@@ -1343,24 +1323,6 @@
           "judgment_ready": false
         },
         {
-          "id": "a0WJ200000CDSBJMA5",
-          "title": "【４次公募】令和6年度補正予算 中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDSBJMA5",
-          "industry_slugs": [
-            "untagged"
-          ],
-          "judgment_ready": true
-        },
-        {
-          "id": "a0WJ200000CDXgBMAX",
-          "title": "【５次公募】令和7年度補正予算 中堅・中小・スタートアップの賃上げに向けた省力化等の大規模成長投資補助金",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXgBMAX",
-          "industry_slugs": [
-            "untagged"
-          ],
-          "judgment_ready": true
-        },
-        {
           "id": "mirasapo-33924",
           "title": "中小企業庁担当者に聞く「中小企業省力化投資補助金」",
           "detail_url": "https://mirasapo-plus.go.jp/infomation/33924/",
@@ -1395,6 +1357,24 @@
             "untagged"
           ],
           "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-27809",
+          "title": "中小企業庁担当者に聞く「より活用しやすく!　令和7年中小企業省力化投資補助金のポイント」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/27809/",
+          "industry_slugs": [
+            "untagged"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-27807",
+          "title": "中小企業庁担当者に聞く 「より活用しやすく!　中小企業省力化投資補助金のポイント」",
+          "detail_url": "https://mirasapo-plus.go.jp/hint/27807/",
+          "industry_slugs": [
+            "untagged"
+          ],
+          "judgment_ready": false
         }
       ],
       "source": "中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金",
@@ -1404,7 +1384,7 @@
     {
       "as_of_date": "2025-09-26",
       "still_valid_2026": true,
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "jizokuka-ippan-tsujo",
@@ -1422,6 +1402,51 @@
         "manufacturing-total"
       ],
       "linked_active_sample": [
+        {
+          "id": "mirasapo-33469",
+          "title": "中小企業庁担当者に聞く「持続化補助金」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/33469/",
+          "industry_slugs": [
+            "untagged"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-33462",
+          "title": "中小企業庁担当者に聞く | 令和8年度 小規模事業者持続化補助金のポイント",
+          "detail_url": "https://mirasapo-plus.go.jp/hint/33462/",
+          "industry_slugs": [
+            "untagged"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-28899",
+          "title": "中小企業庁担当者に聞く「令和7年度　小規模事業者持続化補助金（一般型（通常枠）・創業型）のポイント」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/28899/",
+          "industry_slugs": [
+            "untagged"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "prefecture-tokushima-4173195217",
+          "title": "【徳島県】【経済産業省】「小規模事業者持続化補助金<創業型>（第3回）」公募要領の公開について",
+          "detail_url": "https://www.pref.tokushima.lg.jp/entrepreneur/7310232/",
+          "industry_slugs": [
+            "untagged"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-7355749009",
+          "title": "【川崎市】小規模事業者持続化補助金（経済産業省） 外部リンク",
+          "detail_url": "https://www.chusho.meti.go.jp/keiei/shokibo/jizoku/",
+          "industry_slugs": [
+            "untagged"
+          ],
+          "judgment_ready": false
+        },
         {
           "id": "a0WJ200000CDKbTMAX",
           "title": "⼩規模事業者持続化補助⾦＜⼀般型 災害⽀援枠（令和６年能登半島地震等）＞６次公募【商⼯会地区】",
@@ -1448,51 +1473,6 @@
             "untagged"
           ],
           "judgment_ready": true
-        },
-        {
-          "id": "a0WJ200000CDOLIMA5",
-          "title": "⼩規模事業者持続化補助⾦＜⼀般型 災害⽀援枠（令和６年能登半島地震等）＞７次公募【商⼯会地区】",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDOLIMA5",
-          "industry_slugs": [
-            "untagged"
-          ],
-          "judgment_ready": true
-        },
-        {
-          "id": "a0WJ200000CDUg2MAH",
-          "title": "小規模事業者持続化補助金＜一般型 災害支援枠（令和６年能登半島地震等）＞８次公募【商工会議所地区】",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDUg2MAH",
-          "industry_slugs": [
-            "untagged"
-          ],
-          "judgment_ready": true
-        },
-        {
-          "id": "a0WJ200000CDUGBMA5",
-          "title": "⼩規模事業者持続化補助⾦＜⼀般型 災害⽀援枠（令和６年能登半島地震等）＞８次公募【商⼯会地区】",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDUGBMA5",
-          "industry_slugs": [
-            "untagged"
-          ],
-          "judgment_ready": true
-        },
-        {
-          "id": "a0WJ200000CDW4SMAX",
-          "title": "小規模事業者持続化補助金＜一般型 災害支援枠（令和６年能登半島地震等）＞９次公募【商工会議所地区】",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDW4SMAX",
-          "industry_slugs": [
-            "untagged"
-          ],
-          "judgment_ready": true
-        },
-        {
-          "id": "a0WJ200000CDeToMAL",
-          "title": "小規模事業者持続化補助金＜一般型 災害支援枠（令和８年熊本地震）＞１次公募【商工会議所地区】",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDeToMAL",
-          "industry_slugs": [
-            "untagged"
-          ],
-          "judgment_ready": true
         }
       ],
       "source": "小規模事業者持続化補助金＜一般型・通常枠＞",
@@ -1502,7 +1482,7 @@
     {
       "as_of_date": "2025-07-28",
       "still_valid_2026": true,
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "monodukuri",
@@ -1522,51 +1502,6 @@
         "food-beverage"
       ],
       "linked_active_sample": [
-        {
-          "id": "a0WJ200000CDTzMMAX",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（19次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDTzMMAX",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDVkeMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDX4vMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（21次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX4vMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDYimMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（22次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDdtMMAT",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（23次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
         {
           "id": "deep-c3be8b97fb6c",
           "title": "【経済産業省】中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金（3次公募）の公募 - 相模原市ものづくり企業支援サイト",
@@ -1591,6 +1526,47 @@
             "manufacturing-total"
           ],
           "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-29369",
+          "title": "中小企業庁担当者に聞く「ものづくり補助金（令和6年度補正）」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/29369/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-4796395291",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-fix-1170732803",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-44ed55005509",
+          "title": "【経済産業省】「IT導入補助金2024」の概要公表について - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-144-2/",
+          "industry_slugs": [],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-6131b09530c9",
+          "title": "【経済産業省】コンテンツ海外展開促進・基盤強化事業費補助金の募集について（～11/10） - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-142/",
+          "industry_slugs": [],
+          "judgment_ready": false
         }
       ],
       "source": "ものづくり・商業・サービス生産性向上促進補助金",
@@ -1600,7 +1576,7 @@
     {
       "as_of_date": "2025-06-30",
       "still_valid_2026": true,
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "jigyo-saikochiku",
@@ -1699,7 +1675,7 @@
     {
       "as_of_date": "2025-06-30",
       "still_valid_2026": true,
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "△",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "daikibo-seicho-shoryoku",
@@ -1732,24 +1708,6 @@
           "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/seichotoushi/",
           "industry_slugs": [],
           "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDSBJMA5",
-          "title": "【４次公募】令和6年度補正予算 中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDSBJMA5",
-          "industry_slugs": [
-            "untagged"
-          ],
-          "judgment_ready": true
-        },
-        {
-          "id": "a0WJ200000CDXgBMAX",
-          "title": "【５次公募】令和7年度補正予算 中堅・中小・スタートアップの賃上げに向けた省力化等の大規模成長投資補助金",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXgBMAX",
-          "industry_slugs": [
-            "untagged"
-          ],
-          "judgment_ready": true
         },
         {
           "id": "mirasapo-33924",
@@ -1786,6 +1744,24 @@
             "untagged"
           ],
           "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-27809",
+          "title": "中小企業庁担当者に聞く「より活用しやすく!　令和7年中小企業省力化投資補助金のポイント」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/27809/",
+          "industry_slugs": [
+            "untagged"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-27807",
+          "title": "中小企業庁担当者に聞く 「より活用しやすく!　中小企業省力化投資補助金のポイント」",
+          "detail_url": "https://mirasapo-plus.go.jp/hint/27807/",
+          "industry_slugs": [
+            "untagged"
+          ],
+          "judgment_ready": false
         }
       ],
       "source": "中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金",
@@ -1795,7 +1771,7 @@
     {
       "as_of_date": "2024-06-25",
       "still_valid_2026": true,
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "monodukuri",
@@ -1816,51 +1792,6 @@
       ],
       "linked_active_sample": [
         {
-          "id": "a0WJ200000CDTzMMAX",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（19次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDTzMMAX",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDVkeMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDX4vMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（21次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX4vMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDYimMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（22次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDdtMMAT",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（23次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
           "id": "deep-c3be8b97fb6c",
           "title": "【経済産業省】中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金（3次公募）の公募 - 相模原市ものづくり企業支援サイト",
           "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/seichotoushi/",
@@ -1884,6 +1815,47 @@
             "manufacturing-total"
           ],
           "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-29369",
+          "title": "中小企業庁担当者に聞く「ものづくり補助金（令和6年度補正）」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/29369/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-4796395291",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-fix-1170732803",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-44ed55005509",
+          "title": "【経済産業省】「IT導入補助金2024」の概要公表について - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-144-2/",
+          "industry_slugs": [],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-6131b09530c9",
+          "title": "【経済産業省】コンテンツ海外展開促進・基盤強化事業費補助金の募集について（～11/10） - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-142/",
+          "industry_slugs": [],
+          "judgment_ready": false
         }
       ],
       "source": "ものづくり・商業・サービス生産性向上促進補助金",
@@ -1893,7 +1865,7 @@
     {
       "as_of_date": "2024-05-20",
       "still_valid_2026": true,
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "monodukuri",
@@ -1914,51 +1886,6 @@
       ],
       "linked_active_sample": [
         {
-          "id": "a0WJ200000CDTzMMAX",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（19次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDTzMMAX",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDVkeMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDX4vMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（21次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX4vMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDYimMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（22次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDdtMMAT",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（23次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
           "id": "deep-c3be8b97fb6c",
           "title": "【経済産業省】中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金（3次公募）の公募 - 相模原市ものづくり企業支援サイト",
           "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/seichotoushi/",
@@ -1982,6 +1909,47 @@
             "manufacturing-total"
           ],
           "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-29369",
+          "title": "中小企業庁担当者に聞く「ものづくり補助金（令和6年度補正）」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/29369/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-4796395291",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-fix-1170732803",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-44ed55005509",
+          "title": "【経済産業省】「IT導入補助金2024」の概要公表について - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-144-2/",
+          "industry_slugs": [],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-6131b09530c9",
+          "title": "【経済産業省】コンテンツ海外展開促進・基盤強化事業費補助金の募集について（～11/10） - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-142/",
+          "industry_slugs": [],
+          "judgment_ready": false
         }
       ],
       "source": "ものづくり・商業・サービス生産性向上促進補助金",
@@ -1991,7 +1959,7 @@
     {
       "as_of_date": "2024-01-19",
       "still_valid_2026": true,
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "monodukuri",
@@ -2012,51 +1980,6 @@
       ],
       "linked_active_sample": [
         {
-          "id": "a0WJ200000CDTzMMAX",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（19次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDTzMMAX",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDVkeMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDX4vMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（21次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX4vMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDYimMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（22次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDdtMMAT",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（23次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
           "id": "deep-c3be8b97fb6c",
           "title": "【経済産業省】中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金（3次公募）の公募 - 相模原市ものづくり企業支援サイト",
           "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/seichotoushi/",
@@ -2080,6 +2003,47 @@
             "manufacturing-total"
           ],
           "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-29369",
+          "title": "中小企業庁担当者に聞く「ものづくり補助金（令和6年度補正）」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/29369/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-4796395291",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-fix-1170732803",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-44ed55005509",
+          "title": "【経済産業省】「IT導入補助金2024」の概要公表について - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-144-2/",
+          "industry_slugs": [],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-6131b09530c9",
+          "title": "【経済産業省】コンテンツ海外展開促進・基盤強化事業費補助金の募集について（～11/10） - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-142/",
+          "industry_slugs": [],
+          "judgment_ready": false
         }
       ],
       "source": "ものづくり・商業・サービス生産性向上促進補助金",
@@ -2089,7 +2053,7 @@
     {
       "as_of_date": "2023-09-29",
       "still_valid_2026": "unverified",
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "monodukuri",
@@ -2110,51 +2074,6 @@
       ],
       "linked_active_sample": [
         {
-          "id": "a0WJ200000CDTzMMAX",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（19次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDTzMMAX",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDVkeMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDX4vMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（21次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX4vMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDYimMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（22次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDdtMMAT",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（23次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
           "id": "deep-c3be8b97fb6c",
           "title": "【経済産業省】中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金（3次公募）の公募 - 相模原市ものづくり企業支援サイト",
           "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/seichotoushi/",
@@ -2178,6 +2097,47 @@
             "manufacturing-total"
           ],
           "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-29369",
+          "title": "中小企業庁担当者に聞く「ものづくり補助金（令和6年度補正）」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/29369/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-4796395291",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-fix-1170732803",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-44ed55005509",
+          "title": "【経済産業省】「IT導入補助金2024」の概要公表について - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-144-2/",
+          "industry_slugs": [],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-6131b09530c9",
+          "title": "【経済産業省】コンテンツ海外展開促進・基盤強化事業費補助金の募集について（～11/10） - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-142/",
+          "industry_slugs": [],
+          "judgment_ready": false
         }
       ],
       "source": "ものづくり・商業・サービス生産性向上促進補助金",
@@ -2187,7 +2147,7 @@
     {
       "as_of_date": "2023-06-23",
       "still_valid_2026": "unverified",
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "monodukuri",
@@ -2208,51 +2168,6 @@
       ],
       "linked_active_sample": [
         {
-          "id": "a0WJ200000CDTzMMAX",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（19次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDTzMMAX",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDVkeMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDX4vMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（21次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX4vMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDYimMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（22次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDdtMMAT",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（23次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
           "id": "deep-c3be8b97fb6c",
           "title": "【経済産業省】中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金（3次公募）の公募 - 相模原市ものづくり企業支援サイト",
           "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/seichotoushi/",
@@ -2276,6 +2191,47 @@
             "manufacturing-total"
           ],
           "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-29369",
+          "title": "中小企業庁担当者に聞く「ものづくり補助金（令和6年度補正）」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/29369/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-4796395291",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-fix-1170732803",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-44ed55005509",
+          "title": "【経済産業省】「IT導入補助金2024」の概要公表について - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-144-2/",
+          "industry_slugs": [],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-6131b09530c9",
+          "title": "【経済産業省】コンテンツ海外展開促進・基盤強化事業費補助金の募集について（～11/10） - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-142/",
+          "industry_slugs": [],
+          "judgment_ready": false
         }
       ],
       "source": "ものづくり・商業・サービス生産性向上促進補助金",
@@ -2285,7 +2241,7 @@
     {
       "as_of_date": "2023-02-20",
       "still_valid_2026": "unverified",
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "monodukuri",
@@ -2306,51 +2262,6 @@
       ],
       "linked_active_sample": [
         {
-          "id": "a0WJ200000CDTzMMAX",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（19次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDTzMMAX",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDVkeMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDX4vMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（21次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX4vMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDYimMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（22次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDdtMMAT",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（23次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
           "id": "deep-c3be8b97fb6c",
           "title": "【経済産業省】中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金（3次公募）の公募 - 相模原市ものづくり企業支援サイト",
           "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/seichotoushi/",
@@ -2374,6 +2285,47 @@
             "manufacturing-total"
           ],
           "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-29369",
+          "title": "中小企業庁担当者に聞く「ものづくり補助金（令和6年度補正）」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/29369/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-4796395291",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-fix-1170732803",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-44ed55005509",
+          "title": "【経済産業省】「IT導入補助金2024」の概要公表について - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-144-2/",
+          "industry_slugs": [],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-6131b09530c9",
+          "title": "【経済産業省】コンテンツ海外展開促進・基盤強化事業費補助金の募集について（～11/10） - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-142/",
+          "industry_slugs": [],
+          "judgment_ready": false
         }
       ],
       "source": "ものづくり・商業・サービス生産性向上促進補助金",
@@ -2383,7 +2335,7 @@
     {
       "as_of_date": "2022-12-16",
       "still_valid_2026": "unverified",
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "monodukuri",
@@ -2404,51 +2356,6 @@
       ],
       "linked_active_sample": [
         {
-          "id": "a0WJ200000CDTzMMAX",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（19次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDTzMMAX",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDVkeMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDX4vMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（21次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX4vMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDYimMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（22次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDdtMMAT",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（23次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
           "id": "deep-c3be8b97fb6c",
           "title": "【経済産業省】中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金（3次公募）の公募 - 相模原市ものづくり企業支援サイト",
           "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/seichotoushi/",
@@ -2472,6 +2379,47 @@
             "manufacturing-total"
           ],
           "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-29369",
+          "title": "中小企業庁担当者に聞く「ものづくり補助金（令和6年度補正）」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/29369/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-4796395291",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-fix-1170732803",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-44ed55005509",
+          "title": "【経済産業省】「IT導入補助金2024」の概要公表について - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-144-2/",
+          "industry_slugs": [],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-6131b09530c9",
+          "title": "【経済産業省】コンテンツ海外展開促進・基盤強化事業費補助金の募集について（～11/10） - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-142/",
+          "industry_slugs": [],
+          "judgment_ready": false
         }
       ],
       "source": "ものづくり・商業・サービス生産性向上促進補助金",
@@ -2481,7 +2429,7 @@
     {
       "as_of_date": "2022-10-20",
       "still_valid_2026": "unverified",
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "monodukuri",
@@ -2502,51 +2450,6 @@
       ],
       "linked_active_sample": [
         {
-          "id": "a0WJ200000CDTzMMAX",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（19次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDTzMMAX",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDVkeMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDX4vMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（21次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX4vMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDYimMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（22次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDdtMMAT",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（23次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
           "id": "deep-c3be8b97fb6c",
           "title": "【経済産業省】中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金（3次公募）の公募 - 相模原市ものづくり企業支援サイト",
           "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/seichotoushi/",
@@ -2570,6 +2473,47 @@
             "manufacturing-total"
           ],
           "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-29369",
+          "title": "中小企業庁担当者に聞く「ものづくり補助金（令和6年度補正）」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/29369/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-4796395291",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-fix-1170732803",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-44ed55005509",
+          "title": "【経済産業省】「IT導入補助金2024」の概要公表について - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-144-2/",
+          "industry_slugs": [],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-6131b09530c9",
+          "title": "【経済産業省】コンテンツ海外展開促進・基盤強化事業費補助金の募集について（～11/10） - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-142/",
+          "industry_slugs": [],
+          "judgment_ready": false
         }
       ],
       "source": "ものづくり・商業・サービス生産性向上促進補助金",
@@ -2579,7 +2523,7 @@
     {
       "as_of_date": "2022-07-15",
       "still_valid_2026": "unverified",
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "monodukuri",
@@ -2600,51 +2544,6 @@
       ],
       "linked_active_sample": [
         {
-          "id": "a0WJ200000CDTzMMAX",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（19次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDTzMMAX",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDVkeMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDX4vMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（21次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX4vMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDYimMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（22次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDdtMMAT",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（23次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
           "id": "deep-c3be8b97fb6c",
           "title": "【経済産業省】中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金（3次公募）の公募 - 相模原市ものづくり企業支援サイト",
           "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/seichotoushi/",
@@ -2668,6 +2567,47 @@
             "manufacturing-total"
           ],
           "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-29369",
+          "title": "中小企業庁担当者に聞く「ものづくり補助金（令和6年度補正）」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/29369/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-4796395291",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-fix-1170732803",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-44ed55005509",
+          "title": "【経済産業省】「IT導入補助金2024」の概要公表について - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-144-2/",
+          "industry_slugs": [],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-6131b09530c9",
+          "title": "【経済産業省】コンテンツ海外展開促進・基盤強化事業費補助金の募集について（～11/10） - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-142/",
+          "industry_slugs": [],
+          "judgment_ready": false
         }
       ],
       "source": "ものづくり・商業・サービス生産性向上促進補助金",
@@ -2677,7 +2617,7 @@
     {
       "as_of_date": "2022-03-25",
       "still_valid_2026": "unverified",
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "monodukuri",
@@ -2698,51 +2638,6 @@
       ],
       "linked_active_sample": [
         {
-          "id": "a0WJ200000CDTzMMAX",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（19次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDTzMMAX",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDVkeMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDX4vMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（21次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX4vMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDYimMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（22次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDdtMMAT",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（23次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
           "id": "deep-c3be8b97fb6c",
           "title": "【経済産業省】中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金（3次公募）の公募 - 相模原市ものづくり企業支援サイト",
           "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/seichotoushi/",
@@ -2766,6 +2661,47 @@
             "manufacturing-total"
           ],
           "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-29369",
+          "title": "中小企業庁担当者に聞く「ものづくり補助金（令和6年度補正）」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/29369/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-4796395291",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-fix-1170732803",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-44ed55005509",
+          "title": "【経済産業省】「IT導入補助金2024」の概要公表について - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-144-2/",
+          "industry_slugs": [],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-6131b09530c9",
+          "title": "【経済産業省】コンテンツ海外展開促進・基盤強化事業費補助金の募集について（～11/10） - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-142/",
+          "industry_slugs": [],
+          "judgment_ready": false
         }
       ],
       "source": "ものづくり・商業・サービス生産性向上促進補助金",
@@ -2775,7 +2711,7 @@
     {
       "as_of_date": "2022-01-12",
       "still_valid_2026": "unverified",
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "monodukuri",
@@ -2796,51 +2732,6 @@
       ],
       "linked_active_sample": [
         {
-          "id": "a0WJ200000CDTzMMAX",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（19次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDTzMMAX",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDVkeMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDX4vMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（21次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX4vMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDYimMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（22次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDdtMMAT",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（23次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
           "id": "deep-c3be8b97fb6c",
           "title": "【経済産業省】中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金（3次公募）の公募 - 相模原市ものづくり企業支援サイト",
           "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/seichotoushi/",
@@ -2864,6 +2755,47 @@
             "manufacturing-total"
           ],
           "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-29369",
+          "title": "中小企業庁担当者に聞く「ものづくり補助金（令和6年度補正）」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/29369/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-4796395291",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-fix-1170732803",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-44ed55005509",
+          "title": "【経済産業省】「IT導入補助金2024」の概要公表について - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-144-2/",
+          "industry_slugs": [],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-6131b09530c9",
+          "title": "【経済産業省】コンテンツ海外展開促進・基盤強化事業費補助金の募集について（～11/10） - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-142/",
+          "industry_slugs": [],
+          "judgment_ready": false
         }
       ],
       "source": "ものづくり・商業・サービス生産性向上促進補助金",
@@ -2873,7 +2805,7 @@
     {
       "as_of_date": "2021-09-27",
       "still_valid_2026": "unverified",
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "monodukuri",
@@ -2894,51 +2826,6 @@
       ],
       "linked_active_sample": [
         {
-          "id": "a0WJ200000CDTzMMAX",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（19次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDTzMMAX",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDVkeMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDX4vMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（21次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX4vMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDYimMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（22次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDdtMMAT",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（23次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
           "id": "deep-c3be8b97fb6c",
           "title": "【経済産業省】中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金（3次公募）の公募 - 相模原市ものづくり企業支援サイト",
           "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/seichotoushi/",
@@ -2962,6 +2849,47 @@
             "manufacturing-total"
           ],
           "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-29369",
+          "title": "中小企業庁担当者に聞く「ものづくり補助金（令和6年度補正）」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/29369/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-4796395291",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-fix-1170732803",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-44ed55005509",
+          "title": "【経済産業省】「IT導入補助金2024」の概要公表について - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-144-2/",
+          "industry_slugs": [],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-6131b09530c9",
+          "title": "【経済産業省】コンテンツ海外展開促進・基盤強化事業費補助金の募集について（～11/10） - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-142/",
+          "industry_slugs": [],
+          "judgment_ready": false
         }
       ],
       "source": "ものづくり・商業・サービス生産性向上促進補助金",
@@ -2971,7 +2899,7 @@
     {
       "as_of_date": "2021-06-29",
       "still_valid_2026": "unverified",
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "monodukuri",
@@ -2992,51 +2920,6 @@
       ],
       "linked_active_sample": [
         {
-          "id": "a0WJ200000CDTzMMAX",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（19次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDTzMMAX",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDVkeMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDX4vMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（21次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX4vMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDYimMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（22次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDdtMMAT",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（23次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
           "id": "deep-c3be8b97fb6c",
           "title": "【経済産業省】中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金（3次公募）の公募 - 相模原市ものづくり企業支援サイト",
           "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/seichotoushi/",
@@ -3060,6 +2943,47 @@
             "manufacturing-total"
           ],
           "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-29369",
+          "title": "中小企業庁担当者に聞く「ものづくり補助金（令和6年度補正）」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/29369/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-4796395291",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-fix-1170732803",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-44ed55005509",
+          "title": "【経済産業省】「IT導入補助金2024」の概要公表について - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-144-2/",
+          "industry_slugs": [],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-6131b09530c9",
+          "title": "【経済産業省】コンテンツ海外展開促進・基盤強化事業費補助金の募集について（～11/10） - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-142/",
+          "industry_slugs": [],
+          "judgment_ready": false
         }
       ],
       "source": "ものづくり・商業・サービス生産性向上促進補助金",
@@ -3069,7 +2993,7 @@
     {
       "as_of_date": "2021-03-31",
       "still_valid_2026": "unverified",
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "monodukuri",
@@ -3090,51 +3014,6 @@
       ],
       "linked_active_sample": [
         {
-          "id": "a0WJ200000CDTzMMAX",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（19次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDTzMMAX",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDVkeMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDX4vMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（21次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX4vMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDYimMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（22次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDdtMMAT",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（23次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
           "id": "deep-c3be8b97fb6c",
           "title": "【経済産業省】中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金（3次公募）の公募 - 相模原市ものづくり企業支援サイト",
           "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/seichotoushi/",
@@ -3158,6 +3037,47 @@
             "manufacturing-total"
           ],
           "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-29369",
+          "title": "中小企業庁担当者に聞く「ものづくり補助金（令和6年度補正）」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/29369/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-4796395291",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-fix-1170732803",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-44ed55005509",
+          "title": "【経済産業省】「IT導入補助金2024」の概要公表について - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-144-2/",
+          "industry_slugs": [],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-6131b09530c9",
+          "title": "【経済産業省】コンテンツ海外展開促進・基盤強化事業費補助金の募集について（～11/10） - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-142/",
+          "industry_slugs": [],
+          "judgment_ready": false
         }
       ],
       "source": "ものづくり・商業・サービス生産性向上促進補助金",
@@ -3167,7 +3087,7 @@
     {
       "as_of_date": "2021-02-18",
       "still_valid_2026": "unverified",
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "monodukuri",
@@ -3188,51 +3108,6 @@
       ],
       "linked_active_sample": [
         {
-          "id": "a0WJ200000CDTzMMAX",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（19次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDTzMMAX",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDVkeMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDX4vMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（21次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX4vMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDYimMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（22次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDdtMMAT",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（23次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
           "id": "deep-c3be8b97fb6c",
           "title": "【経済産業省】中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金（3次公募）の公募 - 相模原市ものづくり企業支援サイト",
           "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/seichotoushi/",
@@ -3256,6 +3131,47 @@
             "manufacturing-total"
           ],
           "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-29369",
+          "title": "中小企業庁担当者に聞く「ものづくり補助金（令和6年度補正）」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/29369/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-4796395291",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-fix-1170732803",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-44ed55005509",
+          "title": "【経済産業省】「IT導入補助金2024」の概要公表について - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-144-2/",
+          "industry_slugs": [],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-6131b09530c9",
+          "title": "【経済産業省】コンテンツ海外展開促進・基盤強化事業費補助金の募集について（～11/10） - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-142/",
+          "industry_slugs": [],
+          "judgment_ready": false
         }
       ],
       "source": "ものづくり・商業・サービス生産性向上促進補助金",
@@ -3265,7 +3181,7 @@
     {
       "as_of_date": "2020-09-25",
       "still_valid_2026": "unverified",
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "monodukuri",
@@ -3286,51 +3202,6 @@
       ],
       "linked_active_sample": [
         {
-          "id": "a0WJ200000CDTzMMAX",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（19次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDTzMMAX",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDVkeMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDX4vMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（21次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX4vMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDYimMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（22次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDdtMMAT",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（23次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
           "id": "deep-c3be8b97fb6c",
           "title": "【経済産業省】中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金（3次公募）の公募 - 相模原市ものづくり企業支援サイト",
           "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/seichotoushi/",
@@ -3354,6 +3225,47 @@
             "manufacturing-total"
           ],
           "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-29369",
+          "title": "中小企業庁担当者に聞く「ものづくり補助金（令和6年度補正）」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/29369/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-4796395291",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-fix-1170732803",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-44ed55005509",
+          "title": "【経済産業省】「IT導入補助金2024」の概要公表について - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-144-2/",
+          "industry_slugs": [],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-6131b09530c9",
+          "title": "【経済産業省】コンテンツ海外展開促進・基盤強化事業費補助金の募集について（～11/10） - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-142/",
+          "industry_slugs": [],
+          "judgment_ready": false
         }
       ],
       "source": "ものづくり・商業・サービス生産性向上促進補助金",
@@ -3363,7 +3275,7 @@
     {
       "as_of_date": "2020-06-30",
       "still_valid_2026": "unverified",
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "monodukuri",
@@ -3384,51 +3296,6 @@
       ],
       "linked_active_sample": [
         {
-          "id": "a0WJ200000CDTzMMAX",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（19次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDTzMMAX",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDVkeMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDX4vMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（21次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX4vMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDYimMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（22次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDdtMMAT",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（23次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
           "id": "deep-c3be8b97fb6c",
           "title": "【経済産業省】中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金（3次公募）の公募 - 相模原市ものづくり企業支援サイト",
           "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/seichotoushi/",
@@ -3452,6 +3319,47 @@
             "manufacturing-total"
           ],
           "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-29369",
+          "title": "中小企業庁担当者に聞く「ものづくり補助金（令和6年度補正）」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/29369/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-4796395291",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-fix-1170732803",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-44ed55005509",
+          "title": "【経済産業省】「IT導入補助金2024」の概要公表について - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-144-2/",
+          "industry_slugs": [],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-6131b09530c9",
+          "title": "【経済産業省】コンテンツ海外展開促進・基盤強化事業費補助金の募集について（～11/10） - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-142/",
+          "industry_slugs": [],
+          "judgment_ready": false
         }
       ],
       "source": "ものづくり・商業・サービス生産性向上促進補助金",
@@ -3461,7 +3369,7 @@
     {
       "as_of_date": "2020-04-28",
       "still_valid_2026": "unverified",
-      "retrieved_at": "2026-12-28",
+      "retrieved_at": "2026-12-29",
       "veritas": "✅",
       "metric_id": "jp.subsidy.adoption_stats",
       "program_key": "monodukuri",
@@ -3482,51 +3390,6 @@
       ],
       "linked_active_sample": [
         {
-          "id": "a0WJ200000CDTzMMAX",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（19次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDTzMMAX",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDVkeMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDX4vMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（21次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX4vMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDYimMAH",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（22次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
-          "id": "a0WJ200000CDdtMMAT",
-          "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（23次締切）",
-          "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT",
-          "industry_slugs": [
-            "manufacturing-total"
-          ],
-          "judgment_ready": false
-        },
-        {
           "id": "deep-c3be8b97fb6c",
           "title": "【経済産業省】中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金（3次公募）の公募 - 相模原市ものづくり企業支援サイト",
           "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/seichotoushi/",
@@ -3549,6 +3412,47 @@
           "industry_slugs": [
             "manufacturing-total"
           ],
+          "judgment_ready": false
+        },
+        {
+          "id": "mirasapo-29369",
+          "title": "中小企業庁担当者に聞く「ものづくり補助金（令和6年度補正）」",
+          "detail_url": "https://mirasapo-plus.go.jp/infomation/29369/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-4796395291",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "city-kawasaki-fix-1170732803",
+          "title": "【川崎市】ものづくり補助金（経済産業省） 外部リンク",
+          "detail_url": "http://portal.monodukuri-hojo.jp/",
+          "industry_slugs": [
+            "manufacturing-total"
+          ],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-44ed55005509",
+          "title": "【経済産業省】「IT導入補助金2024」の概要公表について - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-144-2/",
+          "industry_slugs": [],
+          "judgment_ready": false
+        },
+        {
+          "id": "deep-6131b09530c9",
+          "title": "【経済産業省】コンテンツ海外展開促進・基盤強化事業費補助金の募集について（～11/10） - 相模原市ものづくり企業支援サイト",
+          "detail_url": "https://industry.city.sagamihara.kanagawa.jp/cat_info/meti-142/",
+          "industry_slugs": [],
           "judgment_ready": false
         }
       ],
