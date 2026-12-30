@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "catalog_total": 40,
   "present": 40,
   "missing": 0,
@@ -957,6 +957,7 @@
         "mirasapo-624",
         "mirasapo-621",
         "mirasapo-619",
+        "mirasapo-34625",
         "mirasapo-34502",
         "mirasapo-34481",
         "mirasapo-34230",
@@ -967,8 +968,7 @@
         "mirasapo-34024",
         "mirasapo-33237",
         "mirasapo-33372",
-        "mirasapo-33970",
-        "mirasapo-33956"
+        "mirasapo-33970"
       ],
       "eligibility_depth": "page_detail"
     },
