@@ -1,9 +1,9 @@
 {
  "ok": true,
  "workflow": "hojin_tender_finder_index",
- "built_at": "2026-12-28T11:21:21+09:00",
+ "built_at": "2026-12-30T11:55:34+09:00",
  "records": 8403,
- "open_now": 3410,
+ "open_now": 3364,
  "with_deadline": 4431,
  "with_past": 1177,
  "with_regular_firm": 795,

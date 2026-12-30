@@ -1,8 +1,8 @@
 {
  "schema": "edinet_codelist_v1",
- "as_of_date": "2026-12-28",
+ "as_of_date": "2026-12-30",
  "still_valid_2026": true,
- "retrieved_at": "2026-12-28T11:17:12+09:00",
+ "retrieved_at": "2026-12-30T11:54:09+09:00",
  "source_ref": {
   "publisher_ja": "金融庁 EDINET",
   "dataset_ja": "EDINETコードリスト",
@@ -14,8 +14,8 @@
   "note_ja": "提出者法人番号の列をそのまま採る。13桁でない提出者は matched:false とraw_name を残す。社名から番号を推測しない"
  },
  "counts": {
-  "filers": 11513,
-  "with_hojin_bango": 7323,
+  "filers": 11509,
+  "with_hojin_bango": 7326,
   "listed": 3818
  },
  "filers": {
@@ -29971,6 +29971,14 @@
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
+  "E06779": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "市川　周作",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "個人（組合発行者を除く）"
+  },
   "E06786": {
    "hojin_bango": null,
    "matched": false,
@@ -31607,6 +31615,14 @@
    "hojin_bango": null,
    "matched": false,
    "raw_name": "安川　秀俊",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "個人（組合発行者を除く）"
+  },
+  "E08576": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "河野　義勝",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
@@ -39166,7 +39182,7 @@
   "E23871": {
    "hojin_bango": "4180001088600",
    "matched": true,
-   "raw_name": "テクノホライゾン株式会社",
+   "raw_name": "ＥＬＭＯ株式会社",
    "securities_code": "66290",
    "listed": true,
    "filer_kind_ja": "内国法人・組合"
@@ -45283,6 +45299,14 @@
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
   },
+  "E30055": {
+   "hojin_bango": "4010001134610",
+   "matched": true,
+   "raw_name": "株式会社キーストーン・パートナース",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合"
+  },
   "E30058": {
    "hojin_bango": "4010401053237",
    "matched": true,
@@ -50371,14 +50395,6 @@
    "listed": true,
    "filer_kind_ja": "内国法人・組合"
   },
-  "E32115": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "齋藤　邦彦",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
   "E32117": {
    "hojin_bango": "9290001003394",
    "matched": true,
@@ -55099,14 +55115,6 @@
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
-  "E33718": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "峯村　剛",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
   "E33724": {
    "hojin_bango": "9130001045709",
    "matched": true,
@@ -57027,14 +57035,6 @@
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   },
-  "E34317": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "Ｄｒａｐｅｒ　Ｎｅｘｕｓ　Ｖｅｎｔｕｒｅ　Ｐａｒｔｎｅｒｓ　ＩＩ，　ＬＬＣ",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "外国法人・組合（有価証券報告書等の提出義務者以外）"
-  },
   "E34318": {
    "hojin_bango": "6480001006521",
    "matched": true,
@@ -57591,14 +57591,6 @@
    "hojin_bango": null,
    "matched": false,
    "raw_name": "佐久間　亮輔",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
-  "E34504": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "東京貴宝取引先持株会　理事長　近藤　誠",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
@@ -61930,6 +61922,14 @@
    "securities_code": "73510",
    "listed": true,
    "filer_kind_ja": "内国法人・組合"
+  },
+  "E35782": {
+   "hojin_bango": null,
+   "matched": false,
+   "raw_name": "中野　秀樹",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "個人（組合発行者を除く）"
   },
   "E35785": {
    "hojin_bango": null,
@@ -67131,14 +67131,6 @@
    "listed": true,
    "filer_kind_ja": "内国法人・組合"
   },
-  "E37162": {
-   "hojin_bango": "1010001221246",
-   "matched": true,
-   "raw_name": "ＴＣＳアライアンス株式会社",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
-  },
   "E37163": {
    "hojin_bango": "7010403025900",
    "matched": true,
@@ -67226,14 +67218,6 @@
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
-  },
-  "E37179": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "政木　喜仁",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
   },
   "E37183": {
    "hojin_bango": "1010001221460",
@@ -67523,14 +67507,6 @@
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
   },
-  "E37267": {
-   "hojin_bango": "5140002047500",
-   "matched": true,
-   "raw_name": "井上不動産有限会社",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
-  },
   "E37268": {
    "hojin_bango": null,
    "matched": false,
@@ -67683,14 +67659,6 @@
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
   },
-  "E37298": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "高木　毅",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
   "E37300": {
    "hojin_bango": null,
    "matched": false,
@@ -67767,22 +67735,6 @@
    "hojin_bango": null,
    "matched": false,
    "raw_name": "奥脇　隆司",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
-  "E37326": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "亀井　信吾",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
-  "E37327": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "高橋　直也",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
@@ -68067,14 +68019,6 @@
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
   },
-  "E37394": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "丸尾　治男",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
   "E37397": {
    "hojin_bango": "7011101040753",
    "matched": true,
@@ -68119,14 +68063,6 @@
    "hojin_bango": null,
    "matched": false,
    "raw_name": "福井　英治",
-   "securities_code": null,
-   "listed": false,
-   "filer_kind_ja": "個人（組合発行者を除く）"
-  },
-  "E37405": {
-   "hojin_bango": null,
-   "matched": false,
-   "raw_name": "藤原　寛",
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
@@ -91267,6 +91203,14 @@
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
   },
+  "E42323": {
+   "hojin_bango": "5011001103678",
+   "matched": true,
+   "raw_name": "株式会社スリーシェイク",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合"
+  },
   "E42325": {
    "hojin_bango": "2011001122086",
    "matched": true,
@@ -91699,6 +91643,14 @@
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
   },
+  "E42455": {
+   "hojin_bango": "2120001142579",
+   "matched": true,
+   "raw_name": "株式会社ヴィタ",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合"
+  },
   "E42460": {
    "hojin_bango": "3010401182417",
    "matched": true,
@@ -92027,6 +91979,14 @@
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
   },
+  "E42549": {
+   "hojin_bango": "7010401196074",
+   "matched": true,
+   "raw_name": "ＲｅＤｉｇｉｔａｌ株式会社",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
+  },
   "E42550": {
    "hojin_bango": "5250001005927",
    "matched": true,
@@ -92122,6 +92082,14 @@
    "securities_code": null,
    "listed": false,
    "filer_kind_ja": "個人（組合発行者を除く）"
+  },
+  "E42614": {
+   "hojin_bango": "5010005034673",
+   "matched": true,
+   "raw_name": "公益財団法人ＪＡＣ環境動物保護財団",
+   "securities_code": null,
+   "listed": false,
+   "filer_kind_ja": "内国法人・組合（有価証券報告書等の提出義務者以外）"
   }
  }
 }
