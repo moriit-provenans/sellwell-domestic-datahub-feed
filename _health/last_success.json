@@ -20,8 +20,8 @@
     "census_firms_by_pref_obs": 2408,
     "updated_at": "2026-07-30"
   },
-  "as_of_date": "2026-12-30",
-  "retrieved_at": "2026-12-30T11:26:58+09:00",
+  "as_of_date": "2026-12-31",
+  "retrieved_at": "2026-12-31T11:16:32+09:00",
   "items_total": 31278,
   "judgment_ready_total": 1122,
   "has_guidelines_body_count": 8956,
@@ -174,15 +174,15 @@
   "workflow": "sellwell_domestic_feed_daily",
   "note_ja": "日次補助金＋Stage4 judgment＋finder_index v2（REQ-030 F / REQ-035 / REQ-044）",
   "finder_index_schema": "2.0.0",
-  "finder_index_count": 30850,
-  "finder_index_bytes": 16388907,
-  "finder_index_gz_bytes": 2004888,
-  "finder_index_as_of": "2026-12-30",
-  "finder_index_updated_at": "2026-12-30T11:26:46+09:00",
+  "finder_index_count": 30851,
+  "finder_index_bytes": 16382445,
+  "finder_index_gz_bytes": 2004974,
+  "finder_index_as_of": "2026-12-31",
+  "finder_index_updated_at": "2026-12-31T11:16:21+09:00",
   "finder_index_exclude": {
     "dropped_news": 631,
     "dropped_dead_or_soft_dead": 0,
-    "active_count": 31481
+    "active_count": 31482
   },
   "ok": true,
   "p0": {
