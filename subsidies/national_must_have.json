@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "catalog_total": 40,
   "present": 40,
   "missing": 0,
@@ -784,7 +784,6 @@
         "prefecture-gunma-4342159714",
         "prefecture-gunma-2682157053",
         "prefecture-gunma-9869749141",
-        "prefecture-shimane-3865850257",
         "prefecture-ehime-6012566172",
         "prefecture-ehime-1312264139",
         "prefecture-okinawa-3368285418",
@@ -796,7 +795,8 @@
         "city-hiroshima-city-8941208324",
         "city-hiroshima-city-9611532290",
         "city-hiroshima-city-2174596182",
-        "city-hiroshima-city-4476910204"
+        "city-hiroshima-city-4476910204",
+        "city-hiroshima-city-8524482365"
       ],
       "eligibility_depth": "page_detail"
     },
